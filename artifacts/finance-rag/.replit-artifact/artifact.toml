@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Finance RAG"
+description = "A focused analyst workspace for uploading quarterly financial-results PDFs, indexing them for retrieval, and asking plain-English questions with page-level citations."
+version = "1.0.0"
+id = "artifacts/finance-rag"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22952
+
+[services.development]
+run = "pnpm --filter @workspace/finance-rag run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/finance-rag", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/finance-rag/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22952"
+BASE_PATH = "/"

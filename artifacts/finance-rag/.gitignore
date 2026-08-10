@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+.streamlit/
+chroma_db/*
+!chroma_db/.gitkeep
+data/*
+!data/.gitkeep
