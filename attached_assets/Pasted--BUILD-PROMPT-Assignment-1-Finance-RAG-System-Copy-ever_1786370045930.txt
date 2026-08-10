@@ -1,0 +1,109 @@
+# BUILD PROMPT — Assignment 1: Finance RAG System
+
+Copy everything below into your coding assistant (Claude Code / Cursor / etc.) as a single instruction.
+
+---
+
+## ROLE
+You are a senior Python engineer. Build a complete, working Retrieval-Augmented-Generation (RAG) application called **finance-rag** that lets an analyst upload quarterly financial-results PDFs, ask questions in plain English, and get answers with cited page numbers. Keep the implementation simple — no re-ranking, no hybrid search, no agents, no fine-tuning.
+
+## TECH STACK (mandatory — do not substitute)
+| Component | Requirement |
+|---|---|
+| Language | Python 3.10+ |
+| PDF reading | `pypdf`, `pdfplumber`, or LangChain's `PyPDFLoader` |
+| Chunking | Recursive character splitting, chunk size **800–1200 chars**, overlap **100–200 chars** |
+| Embeddings | OpenAI `text-embedding-3-small` |
+| Vector DB | ChromaDB, **persisted to disk** (must survive an app restart) |
+| Answering model | GPT-4o, temperature **0–0.2** |
+| Orchestration | LangChain, LangGraph, or the plain `openai` SDK (your choice) |
+| UI | Streamlit or Gradio |
+| Secrets | `.env` file + `python-dotenv`, `.env` listed in `.gitignore` |
+
+## PROJECT FOLDER STRUCTURE (must match exactly)
+```
+finance-rag/
+├── app.py              # Streamlit / Gradio interface
+├── ingest.py            # load, chunk, embed, store in Chroma
+├── rag.py                # retrieve + prompt + call GPT-4o
+├── api/main.py           # optional FastAPI backend
+├── data/                 # quarterly PDFs go here (leave empty for now)
+├── chroma_db/            # persisted vector store
+├── requirements.txt
+├── .env.example           # OPENAI_API_KEY=your_key_here
+├── .gitignore            # must include .env and chroma_db/ if large
+└── README.md
+```
+
+## CORE FEATURES (all mandatory)
+1. **Upload** — user can upload one or more PDF files from the UI.
+2. **Index** — a button that processes uploaded files and shows confirmation, e.g. `"3 files processed, 214 chunks stored."`
+3. **Ask** — a text box + submit button for the user's question.
+4. **Answer** — GPT-4o's answer displayed clearly.
+5. **Sources** — under every answer, show the file name + page number of each chunk used, so the answer can be manually verified against the PDF.
+6. **Honest refusal** — if the answer isn't in the documents, say so instead of guessing (see system prompt below).
+7. **Persistence** — stop and restart the app; previously indexed docs remain searchable without re-upload.
+
+## FILE-BY-FILE INSTRUCTIONS
+
+### `ingest.py`
+- Function to load PDF(s), extract text **with page numbers preserved** (store page number as metadata per chunk).
+- Recursive character text splitter: chunk_size=1000 (default within 800–1200), chunk_overlap=150 (default within 100–200), both configurable as constants at the top of the file.
+- Embed each chunk with `text-embedding-3-small`.
+- Upsert into a persistent Chroma collection (`chroma_db/`), storing `{file_name, page_number}` as metadata on every chunk.
+- Return a summary dict: `{"files": n, "chunks": n}`.
+
+### `rag.py`
+- Function `answer_question(question, top_k=5)`:
+  - Embed the question, query Chroma for top_k nearest chunks.
+  - Build a context block from retrieved chunks, each tagged with its file name + page number.
+  - Call GPT-4o (temperature ≤0.2) with the system prompt below.
+  - Return `{"answer": str, "sources": [{"file": str, "page": int}, ...]}`.
+
+### System prompt (use this exact intent, wording can be adapted)
+```
+Answer only from the context provided below. If the context does not contain
+the answer, reply that the information is not available in the uploaded
+documents. Do not use outside knowledge. Do not guess or fabricate numbers.
+```
+
+### `app.py` (Streamlit or Gradio)
+- File uploader → calls `ingest.py` → shows chunk-count confirmation.
+- Question box + submit → calls `rag.py` → displays answer + a "Sources" expandable section listing file/page for each retrieved chunk.
+- Load the persisted Chroma collection on startup so previously indexed data is available without re-upload.
+
+### `api/main.py` (BONUS — implement if time permits)
+FastAPI service with these exact endpoints, run via `uvicorn main:app --reload`:
+
+| Method | Endpoint | Input | Output |
+|---|---|---|---|
+| POST | `/ingest` | one or more PDF files | `{"files": 3, "chunks": 214}` |
+| POST | `/ask` | `{"question": "...", "top_k": 4}` | `{"answer": "...", "sources": [{"file": "...", "page": 7}]}` |
+| GET | `/stats` | — | collection name, total chunks, embedding model, LLM model |
+
+If built, wire `app.py` to call these endpoints over HTTP instead of doing the work inline.
+
+## ADDITIONAL REQUIREMENTS
+- `requirements.txt` with pinned versions of all libraries used.
+- `.env.example` with `OPENAI_API_KEY=your_key_here`.
+- `.gitignore` must include `.env`.
+- `README.md` scaffold (leave placeholders) with sections for: chosen company + PDF links, setup/run instructions, chunk size/overlap rationale, screenshots, the 10 test-question answers, and an honest "what didn't work well" note.
+- Add basic error handling (e.g., empty PDF, no API key set, no documents indexed yet when a question is asked).
+- Print retrieved chunks to console/logs when answering (helps debug retrieval quality later).
+
+## DO NOT DO YET
+- Do not hardcode or pre-load any specific company's PDFs into `data/` — leave it empty.
+- Do not write the final README content with actual test-question answers — that comes in a follow-up prompt once real data is ingested.
+- Do not add re-ranking, hybrid search, agents, or fine-tuning — out of scope and will lose marks per the rubric.
+
+## ACCEPTANCE CHECKLIST (verify before considering this done)
+- [ ] App runs locally (`streamlit run app.py` or `python app.py`)
+- [ ] Upload → Index → chunk count confirmation works
+- [ ] Ask → Answer → Sources (file + page) all render correctly
+- [ ] Restarting the app preserves previously indexed data
+- [ ] Asking something not in the documents triggers the honest-refusal response, not a guess
+- [ ] `.env` is git-ignored; no API key anywhere in source
+- [ ] (Bonus) All three FastAPI endpoints work via `/docs`
+
+---
+*Once this app is working end-to-end with a placeholder/empty `data/` folder, I'll give you a second, dataset-specific prompt to actually ingest real quarterly PDFs and generate the test-question answers for the README.*
