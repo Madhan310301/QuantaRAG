@@ -11,7 +11,7 @@ _Placeholder: add the company and source PDF links after selecting the dataset._
 
 ```bash
 cp .env.example .env
-# Add OPENAI_API_KEY to .env
+# Add GEMINI_API_KEY to .env
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -24,7 +24,8 @@ uvicorn api.main:app --reload
 
 The Chroma collection persists in `chroma_db/`, so indexed documents remain
 available after restarting the app. Leave `data/` empty until the dataset is
-selected.
+selected. Gemini provides both the embedding model and the grounded answer
+model in this implementation.
 
 ## Chunk size and overlap rationale
 

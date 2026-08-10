@@ -14,14 +14,14 @@ from typing import BinaryIO, Iterable
 
 import chromadb
 from dotenv import load_dotenv
-from openai import OpenAI
+from google import genai
 from pypdf import PdfReader
 
 load_dotenv()
 
 CHUNK_SIZE = 1000
 CHUNK_OVERLAP = 150
-EMBEDDING_MODEL = "text-embedding-3-small"
+EMBEDDING_MODEL = "gemini-embedding-001"
 COLLECTION_NAME = "finance_documents"
 PROJECT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PROJECT_DIR / "data"
@@ -29,16 +29,16 @@ CHROMA_DIR = PROJECT_DIR / "chroma_db"
 
 
 def _require_api_key() -> str:
-    api_key = os.getenv("OPENAI_API_KEY")
+    api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError(
-            "OPENAI_API_KEY is not configured. Add it to .env before indexing documents."
+            "GEMINI_API_KEY is not configured. Add it to .env before indexing documents."
         )
     return api_key
 
 
-def _openai_client() -> OpenAI:
-    return OpenAI(api_key=_require_api_key())
+def _gemini_client() -> genai.Client:
+    return genai.Client(api_key=_require_api_key())
 
 
 def get_collection():
@@ -126,8 +126,11 @@ def _extract_pages(stream: BinaryIO | bytes) -> list[tuple[int, str]]:
 
 
 def _embed(texts: list[str]) -> list[list[float]]:
-    response = _openai_client().embeddings.create(model=EMBEDDING_MODEL, input=texts)
-    return [item.embedding for item in response.data]
+    response = _gemini_client().models.embed_content(
+        model=EMBEDDING_MODEL,
+        contents=texts,
+    )
+    return [embedding.values for embedding in response.embeddings]
 
 
 def ingest_documents(documents: Iterable[tuple[str, bytes]]) -> dict[str, int]:

@@ -7,13 +7,14 @@ import os
 from typing import Any
 
 from dotenv import load_dotenv
-from openai import OpenAI
+from google import genai
+from google.genai import types
 
 from ingest import EMBEDDING_MODEL, get_collection
 
 load_dotenv()
 
-LLM_MODEL = "gpt-4o"
+LLM_MODEL = "gemini-2.5-flash"
 TOP_K = 5
 SYSTEM_PROMPT = """Answer only from the context provided below. If the context does not contain
 the answer, reply that the information is not available in the uploaded
@@ -22,13 +23,13 @@ documents. Do not use outside knowledge. Do not guess or fabricate numbers."""
 logger = logging.getLogger(__name__)
 
 
-def _openai_client() -> OpenAI:
-    api_key = os.getenv("OPENAI_API_KEY")
+def _gemini_client() -> genai.Client:
+    api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
         raise RuntimeError(
-            "OPENAI_API_KEY is not configured. Add it to .env before asking questions."
+            "GEMINI_API_KEY is not configured. Add it to .env before asking questions."
         )
-    return OpenAI(api_key=api_key)
+    return genai.Client(api_key=api_key)
 
 
 def answer_question(question: str, top_k: int = TOP_K) -> dict[str, Any]:
@@ -45,11 +46,11 @@ def answer_question(question: str, top_k: int = TOP_K) -> dict[str, Any]:
             "sources": [],
         }
 
-    client = _openai_client()
-    query_embedding = client.embeddings.create(
+    client = _gemini_client()
+    query_embedding = client.models.embed_content(
         model=EMBEDDING_MODEL,
-        input=[question],
-    ).data[0].embedding
+        contents=question,
+    ).embeddings[0].values
     results = collection.query(
         query_embeddings=[query_embedding],
         n_results=max(1, min(top_k, 20)),
@@ -81,18 +82,15 @@ def answer_question(question: str, top_k: int = TOP_K) -> dict[str, Any]:
         )
 
     context = "\n\n".join(context_parts)
-    response = client.chat.completions.create(
+    response = client.models.generate_content(
         model=LLM_MODEL,
-        temperature=0.1,
-        messages=[
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {
-                "role": "user",
-                "content": f"Context:\n{context}\n\nQuestion: {question}",
-            },
-        ],
+        contents=f"Context:\n{context}\n\nQuestion: {question}",
+        config=types.GenerateContentConfig(
+            system_instruction=SYSTEM_PROMPT,
+            temperature=0.1,
+        ),
     )
-    answer = response.choices[0].message.content or (
+    answer = response.text or (
         "The information is not available in the uploaded documents."
     )
     return {"answer": answer, "sources": sources}

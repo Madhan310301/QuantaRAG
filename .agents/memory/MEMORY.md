@@ -1,0 +1,1 @@
+- [Gemini RAG provider](gemini-rag-provider.md) — Gemini direct-key mode is used when the RAG flow needs embeddings, since managed Gemini access does not provide embeddings.

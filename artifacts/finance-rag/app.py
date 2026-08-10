@@ -34,8 +34,8 @@ with st.sidebar:
     if st.button("Index selected files", type="primary", use_container_width=True):
         if not uploads:
             st.warning("Select at least one PDF first.")
-        elif not os.getenv("OPENAI_API_KEY"):
-            st.error("OPENAI_API_KEY is missing. Add it to .env to enable indexing.")
+        elif not os.getenv("GEMINI_API_KEY"):
+            st.error("GEMINI_API_KEY is missing. Add it to .env to enable indexing.")
         else:
             try:
                 summary = ingest_documents(
