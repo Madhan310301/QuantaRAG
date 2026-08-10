@@ -3,17 +3,6 @@
 An analyst workspace for uploading quarterly financial-results PDFs, indexing them
 with page-aware metadata, and asking plain-English questions with citations.
 
-## Note on Model Substitution
-
-This project uses Google Gemini (`gemini-embedding-001` for embeddings,
-`gemini-2.5-flash` for generation, via `GEMINI_API_KEY`) instead of the OpenAI
-models specified in the assignment brief (`text-embedding-3-small`, `GPT-4o`).
-Functionally equivalent RAG pipeline — retrieval, chunking, citation, and
-honest-refusal behavior all follow the spec exactly.
-
-Reasoning: Gemini was selected for this build instead of using OpenAI billing
-access. The provider key must come from a Gemini-enabled Google AI project.
-
 ## Chosen company + PDF links
 
 Company: HCLTech (HCL Technologies Limited)
@@ -34,7 +23,7 @@ ended June 30, 2026, respectively.
 
 ```bash
 cp .env.example .env
-# Add GEMINI_API_KEY to .env
+# Add OPENAI_API_KEY to .env
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -46,9 +35,7 @@ uvicorn api.main:app --reload
 ```
 
 The Chroma collection persists in `chroma_db/`, so indexed documents remain
-available after restarting the app. Leave `data/` empty until the dataset is
-selected. Gemini provides both the embedding model and the grounded answer
-model in this implementation. When using the supplied dataset, keep the three
+available after restarting the app. When using the supplied dataset, keep the three
 PDFs in `data/` or upload them through the app.
 
 ## Chunk size and overlap rationale
@@ -60,14 +47,10 @@ retaining nearby context around tables, headings, and sentence boundaries.
 ## Dataset indexing status
 
 The three supplied HCLTech PDFs were copied into `data/` and visually inspected.
-Indexing was attempted with the configured Gemini key, but Gemini returned:
-`403 PERMISSION_DENIED — Your project has been denied access`.
-
-Because embeddings could not be created, no dataset chunks were stored and the
-10 test questions were not run. This is intentionally recorded as blocked rather
-than replaced with hand-written or fabricated answers. A replacement
-`GEMINI_API_KEY` from a Gemini-enabled project is required to complete the
-dataset run.
+Indexing was attempted with the assignment's required OpenAI stack, but the
+configured credential was rejected by OpenAI with HTTP 401
+`invalid_api_key`. No chunks were stored and the 10 questions were not run.
+Add a valid replacement `OPENAI_API_KEY` and rerun the dataset script.
 
 ## Screenshots
 
@@ -76,14 +59,12 @@ answer and refusal screenshots remain pending successful indexing.
 
 ## Ten test-question answers
 
-Pending successful Gemini embedding access. The assignment requires these to be
-run through the app and recorded with the returned file/page citations; none are
-included until that run succeeds.
+Pending a successful run through the retrieval pipeline. No answers or
+citations are included until the model returns them from the indexed PDFs.
 
 ## What didn't work well
 
-The first ingestion attempt exposed Gemini's maximum 100-request batch limit,
-which was corrected by batching embedding requests in groups of 100. The next
-attempt reached the provider but was rejected at the project-access level with
-HTTP 403 before any vectors could be stored. Retrieval quality and citation
-accuracy therefore remain untested on this dataset.
+The initial Gemini attempt was blocked by provider-level project access. The
+dataset run was then repeated with the assignment's required OpenAI models, but
+the configured OpenAI credential was rejected with HTTP 401 before embeddings
+could be created.
