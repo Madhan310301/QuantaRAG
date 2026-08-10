@@ -126,11 +126,15 @@ def _extract_pages(stream: BinaryIO | bytes) -> list[tuple[int, str]]:
 
 
 def _embed(texts: list[str]) -> list[list[float]]:
-    response = _gemini_client().models.embed_content(
-        model=EMBEDDING_MODEL,
-        contents=texts,
-    )
-    return [embedding.values for embedding in response.embeddings]
+    client = _gemini_client()
+    embeddings: list[list[float]] = []
+    for start in range(0, len(texts), 100):
+        response = client.models.embed_content(
+            model=EMBEDDING_MODEL,
+            contents=texts[start : start + 100],
+        )
+        embeddings.extend(embedding.values for embedding in response.embeddings)
+    return embeddings
 
 
 def ingest_documents(documents: Iterable[tuple[str, bytes]]) -> dict[str, int]:

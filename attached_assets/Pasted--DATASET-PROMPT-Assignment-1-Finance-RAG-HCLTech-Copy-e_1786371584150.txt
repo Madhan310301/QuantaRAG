@@ -1,0 +1,69 @@
+# DATASET PROMPT — Assignment 1: Finance RAG (HCLTech)
+
+Copy everything below into your coding assistant. Run this *after* `finance-rag` already works end-to-end with an empty `data/` folder.
+
+---
+
+## CONTEXT
+The app is already built. This step ingests real data, runs the 10 required test questions, and finalizes the README. Do not change the tech stack, folder structure, or add features — only touch `data/`, run the app, and write documentation.
+
+## KNOWN DEVIATION TO DOCUMENT (do this first, in README, before anything else)
+This build uses **Gemini** (`gemini-embedding-001` for embeddings, `gemini-2.5-flash` for answering) instead of the OpenAI stack specified in the assignment brief (`text-embedding-3-small` / GPT-4o). This was a deliberate choice, not an oversight. Add a clearly labeled section near the top of the README:
+
+```
+## Note on Model Substitution
+This project uses Google Gemini (gemini-embedding-001 for embeddings,
+gemini-2.5-flash for generation, via GEMINI_API_KEY) instead of the
+OpenAI models specified in the assignment brief (text-embedding-3-small,
+GPT-4o). Functionally equivalent RAG pipeline — retrieval, chunking,
+citation, and honest-refusal behavior all follow the spec exactly.
+Reasoning: [fill in — e.g. no OpenAI billing access / cost / preference].
+```
+
+## STEP 1 — Add the dataset
+Place these HCLTech quarterly investor-release PDFs into `data/` (download manually first, do not fabricate content):
+
+1. `hcltech-q1-fy26-investor-release.pdf` — quarter ended June 30, 2025
+2. `hcltech-q4-fy26-investor-release.pdf` — quarter ended March 31, 2026 (also full-year FY26)
+3. `Financial-Results-for-the-quarter-ended-June-30-2026.pdf` — Q1 FY27
+
+Source: HCLTech investor relations, https://www.hcltech.com/investor-relations/financial-results — if any link above is stale by the time you download, pull the current quarter's "Financial Results" PDF from that page instead and note the substitution in the README.
+
+## STEP 2 — Index
+Run the app, upload all PDFs via the UI (or call `/ingest` if the FastAPI bonus exists), and confirm the chunk-count message appears. Record the exact number in the README (e.g. "3 files processed, N chunks stored").
+
+## STEP 3 — Run these 10 test questions through the app (do not hand-write answers — actually run them and paste real output)
+1. What was HCLTech's revenue in the most recent quarter, and how does it compare QoQ and YoY?
+2. What was the EBIT margin for the most recent quarter?
+3. What was the net income (PAT) for the most recent quarter?
+4. How did HCLTech's Services revenue perform in constant currency terms?
+5. What was HCLSoftware's revenue and ARR trend across the quarters provided?
+6. What was the company's ROIC (return on invested capital) and how did it change YoY?
+7. What was the dividend declared, and what was the payout ratio for the year (if stated)?
+8. Summarize net-new bookings for the most recent quarter — is a specific figure given?
+9. **Trap question (must trigger honest refusal):** What was HCLTech's headcount attrition rate last quarter? *(Not typically in these investor-release PDFs — the app should say it isn't available, not guess.)*
+10. **Trap question (must trigger honest refusal):** What is HCLTech's stock price target set by analysts? *(Not in these documents — must refuse.)*
+
+For every question, record in the README: the question, the answer given, and the file+page citations shown. For the two trap questions, explicitly confirm the app refused rather than fabricated a number — this is a graded behavior.
+
+## STEP 4 — Finalize README
+Fill in every placeholder left from the build step:
+- Company + PDF links (list the exact ones used, with dates)
+- Setup/run instructions (tested, copy-pasteable commands)
+- Chunk size/overlap rationale (why 1000/150, or whatever values were actually used)
+- Screenshots (upload UI, an answer with sources expanded, and the refusal case)
+- All 10 test-question answers from Step 3
+- Honest "what didn't work well" section — e.g. any question where retrieval pulled the wrong page, or where the answer was technically correct but citation was off
+
+## STEP 5 — Sanity check before calling it done
+- [ ] All 3 PDFs indexed into the persisted Chroma store
+- [ ] Restarting the app still finds previously indexed chunks (don't re-upload to verify)
+- [ ] Both trap questions produced honest refusals, not guesses
+- [ ] Every answer's cited page number, when manually checked against the PDF, actually contains that fact
+- [ ] README model-substitution note is in place and undeniable — a grader should not need to dig through code to find it
+- [ ] No API key committed anywhere in the repo
+
+## DO NOT
+- Do not silently swap the model-substitution note for something vaguer — it needs to name both the required stack and what was actually used.
+- Do not invent numbers for the two trap questions to make the demo look more impressive — a correct refusal is worth more than a wrong answer here.
+- Do not add extra UI, endpoints, or retrieval logic beyond what Assignment 1 already has — this step is data + documentation only.

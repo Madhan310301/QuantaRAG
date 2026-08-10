@@ -1,1 +1,2 @@
 - [Gemini RAG provider](gemini-rag-provider.md) — Gemini direct-key mode is used when the RAG flow needs embeddings, since managed Gemini access does not provide embeddings.
+- [Gemini project access](gemini-project-access.md) — Gemini embedding calls can fail with project-level 403 even when the secret is present; verify provider access before dataset runs.
