@@ -10,7 +10,7 @@ The finance RAG implementation uses the direct Gemini API key for both
 not support embeddings, while persistent semantic retrieval requires an
 embedding endpoint.
 
-**How to apply:** Keep the key in Replit Secrets as `GEMINI_API_KEY`; never
+**How to apply:** Set `GEMINI_API_KEY` as an environment variable (e.g. in a `.env` file); never
 place it in source, chat, or committed `.env` files. If switching providers,
 replace both the embedding and generation calls together so stored vectors and
 query vectors remain compatible.

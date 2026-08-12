@@ -44,6 +44,13 @@ Thumbs.db
 .cursor/rules/nx-rules.mdc
 .github/instructions/nx.instructions.md
 
-# Replit
-.cache/
+# Environment & Secrets
+.env
+*.env
+.venv/
+venv/
+__pycache__/
+*.pyc
 .local/
+artifacts/finance-rag/.venv/
+

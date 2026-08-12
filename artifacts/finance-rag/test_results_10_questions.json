@@ -1,0 +1,577 @@
+[
+  {
+    "label": "1. Total Revenue (Q1 FY27)",
+    "question": "What was the total revenue reported in Q1 FY27?",
+    "answer": "The total revenue reported in Q1 FY27 was \u20b934,579 crore.",
+    "sources": [
+      {
+        "file": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page": 17,
+        "quarter": "Q1 FY27"
+      },
+      {
+        "file": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page": 2,
+        "quarter": "Q1 FY27"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 23,
+        "quarter": "Q1 FY26"
+      },
+      {
+        "file": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page": 18,
+        "quarter": "Q1 FY27"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page_number": 17,
+        "quarter": "Q1 FY27",
+        "distance": 0.7167,
+        "text": "[Document: Financial-Results-for-the-quarter-ended-June-30-2026.pdf | Period: Q1 FY27 | Page 17]\n74,143 \n18,422 \n869 \n4,355 \n8,218 \n108,616 \n23,058 \n956 \n22,102 \n5,105 \n345 \n5,450 \n16,652 \n(559) \n148 \n3,633 \n487 \n3,709 \n20,361 \n16,642 \n10 \n16,652 3,705 \n4 \n3,709 \n20,347 \n14 \n20,361 \n543 \n74,622 \n61.46 \n61.36 \n54 \n54"
+      },
+      {
+        "index": 2,
+        "file_name": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page_number": 2,
+        "quarter": "Q1 FY27",
+        "distance": 0.7168,
+        "text": "[Document: Financial-Results-for-the-quarter-ended-June-30-2026.pdf | Period: Q1 FY27 | Page 2]\n74,143 \n18,422 \n869 \n4,355 \n8,218 \n108,616 \n23,058 \n956 \n22,102 \n5,105 \n345 \n5,450 \n16,652 \n(559) \n148 \n3,633 \n487 \n3,709 \n20,361 \n16,642 \n10 \n16,652 3,705 \n4 \n3,709 \n20,347 \n14 \n20,361 \n543 \n74,622 \n61.46 \n61.36 \n54 \n54"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 23,
+        "quarter": "Q1 FY26",
+        "distance": 0.7453,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 23]\nFinancials in \u20b9 for the Quarter ended 30-Jun-25 (Ind AS)Consolidated Income Statement(Amount in \u20b9 Crores)\nIncome StatementQuarter Ended % of Revenue30-Jun-24 31-Mar-25 30-Jun-25 30-Jun-24 31-Mar-25 30-Jun-25Revenues 28,057 30,24630,349 100.0%100.0%100.0%Direct Costs 18,364 19,74220,128 65.5%65.3%66.3%Gross Profits 9,692 10,50410,221 34.5%34.7%33.7%Research & Development407 457 455 1.5% 1.5% 1.5%SG & A 3,492 3,5653,731 12.4%11.8%12.3%EBITDA 5,793 6,4826,035 20.6%21.4%19.9%Depreciation & Amortization998 1,0401,093 3.6% 3.4% 3.6%EBIT 4,795 5,4424,942 17.1%18.0%16.3%Foreign Exchange Gains/(Loss)81 (5) 5 0.3% 0.0% 0.0%Other Income, net 831 298 242 3.0% 1.0% 0.8%Provision for Tax 1,448 1,4261,345 5.2% 4.7% 4.4%Non-controlling interest 2 2 1 0.0% 0.0% 0.0%Net Income 4,257 4,3073,843 15.2%14.2%12.7%EPS (LTM in \u20b9)Basic 60.63 64.1662.64 Diluted 60.52 64.0962.57"
+      },
+      {
+        "index": 4,
+        "file_name": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page_number": 18,
+        "quarter": "Q1 FY27",
+        "distance": 0.7468,
+        "text": "[Document: Financial-Results-for-the-quarter-ended-June-30-2026.pdf | Period: Q1 FY27 | Page 18]\n6 105 \nSegment revenues \nIT and Business Services 26,049 25,443 22,454 \nEngineering and R&D services 5,699 5,787 5,174 \nHCL Software 2,960 2,857 2,826 Inter-segment elimination (129) (106) (105) \nTotal 34,579 33,981 30,349 \nSegment results \nIT and Business Services 4,420 4,149 3,393 \nEngineering and R&D services 888 900 916 \nHCL Software 523 571 633 \nTotal 5,831 5,620 4,942 \nOne-time impact of New Labour Codes - - -\nUnallocable expenses (84) (240) (204) \nOther income 361 322 451 \nProfit before tax 6,108 5,702 5,189 \nTax expense (1,482) (1,212) (1,345) \nProfit for the period/ year 4,626 4,490 3,844 \nNote: \n(t in crores) \nPreviousdear \nende \n31March \n2026 \n(Audited) \n96,094 \n22,056 \n11,994 \n130,144 \n1 \n7 \n403 \n411 \n96,095 \n22,063 \n12,397 \n(411) \n130,144 \n15,390 \n3,703 \n3,304 \n22,397 \n(956) \n(869) \n1,530 \n22,102 \n(5,450) \n16,652 \nAssets and liabilities are not identified to any reportable segments, since these are used interchangeably across segments and \nconsequently, the management believes that it is not practicable or meaningful to provide segment disclosures relating to total assets \nand liabilities."
+      }
+    ]
+  },
+  {
+    "label": "2. Net Profit Comparison (Q4 FY26 vs Q3 FY26)",
+    "question": "How does net profit in Q4 FY26 compare to Q3 FY26?",
+    "answer": "The net profit in Q4 FY26 was \u20b94,488 crore, while in Q3 FY26, it was \u20b94,076 crore.",
+    "sources": [
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 29,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 31,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 10,
+        "quarter": "Q4 & FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 29,
+        "quarter": "Q4 & FY26",
+        "distance": 0.6817,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 29]\nolling interest 2 6 2 0.0% 0.0% 0.0%\nNet Income 4,307 4,795 4,488 14.2% 14.2%* 13.2%*\nEPS (LTM in \u20b9)\nBasic 64.16 63.43 64.12\nDiluted 64.09 63.35 64.01 Excludes the one-time impact of New Labour Codes. Including the same Q3 FY26 EBIT is \u20b95,329 Crores, Net Income is \u20b94,076 Crores, and Diluted EPS is \u20b960.70. FY26 Diluted EPS is \u20b961.36\n* EBIT Margin includes impact of restructuring cost of 65 bps in FY26, 122 bps in Q4, 81 b ps in Q3 and  55 bps in Q2; NI Margin includes imp act of restructuring cost of 49 bps in FY26; 96 bps in Q4, 60 bps in Q3 and 41 bps in Q2"
+      },
+      {
+        "index": 2,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 29,
+        "quarter": "Q4 & FY26",
+        "distance": 0.7001,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 29]\nFinancials in \u20b9 for the Quarter ended 31 -Mar-26 (Ind AS)\nConsolidated Income Statement (Amount in \u20b9 Crores)\nIncome Statement\nQuarter Ended % of Revenue\n31-Mar-25 31-Dec-25 31-Mar-26 31-Mar-25 31-Dec-25 31-Mar-26\nRevenues 30,246 33,872 33,981 100.0% 100.0% 100.0%\nDirect Costs 19,742 22,102 22,537 65.3% 65.3% 66.3%\nGross Profits 10,504 11,770 11,444 34.7% 34.7% 33.7%\nResearch & Development 457 521 530 1.5% 1.5% 1.6%\nSG & A 3,565 3,837 4,202 11.8% 11.3% 12.4%\nEBITDA 6,482 7,412 6,712 21.4% 21.9% 19.8%\nDepreciation & Amortization 1,040 1,127 1,092 3.4% 3.3% 3.2%\nEBIT 5,442 6,285 5,620 18.0% 18.6%* 16.5%*\nForeign Exchange Gains/(Loss) (5) (65) (128) 0.0% (0.2%) (0.4%)\nOther Income, net 298 245 210 1.0% 0.7% 0.6%\nProvision for Tax 1,426 1,664 1,212 4.7% 4.9% 3.6%\nNon-controlling interest 2 6 2 0.0% 0.0% 0.0%\nNet Income 4,307 4,795 4,488 14.2% 14.2%* 13.2%*\nEPS (LTM in \u20b9)\nBasic 64.16 63.43 64.12\nDiluted 64.09 63.35 64.01"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 31,
+        "quarter": "Q4 & FY26",
+        "distance": 0.7021,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 31]\nFinancials in $ for the Quarter ended 31 -Mar-26 (IFRS)\nConsolidated Income Statement\n(Amount in $M)\nIncome Statement\nQuarter Ended % of Revenue\n31-Mar-25 31-Dec-25 31-Mar-26 31-Mar-25 31-Dec-25 31-Mar-26\nRevenues 3,498 3,793 3,682 100.0% 100.0% 100.0%\nDirect Costs 2,285 2,475 2,443 65.3% 65.3% 66.3%\nGross Profits 1,213 1,318 1,239 34.7% 34.7% 33.7%\nResearch & Development 53 58 58 1.5% 1.5% 1.6%\nSG & A 413 429 456 11.8% 11.3% 12.4%\nEBITDA 747 831 725 21.4% 21.9% 19.7%\nDepreciation & Amortization 121 127 118 3.4% 3.3% 3.2%\nEBIT 626 704 607 17.9% 18.6%* 16.5%*\nForeign Exchange Gains/(Loss) (1) (7) (14) 0.0% (0.2%) (0.4%)\nOther Income, net 35 27 23 1.0% 0.7% 0.6%\nProvision for Tax 165 186 130 4.7% 4.9% 3.5%\nNon-controlling  interest 0 1 0 0.0% 0.0% 0.0%\nNet Income 495 537 486 14.2% 14.2%* 13.2%*\nExcludes the one-time impact of New Labour Codes. Including the same Q3 FY26 EBIT is $595M and Net Income is $455M"
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 10,
+        "quarter": "Q4 & FY26",
+        "distance": 0.7041,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 10]\nRevenue Growth YoY INR Services YoY INR\nExcludes the one-time impact of New Labour Codes: \u20b9956 Crores at EBIT and \u20b9719 Crores at Net Income in Q3 FY26 * EBIT M argin inclu des impact of restructuring cost of 65 bps in FY26, 122 bps in Q4 FY26, 81 bps in Q3 FY26 and 55 bps in Q2 FY26\n* Net Income Margin includes impact of restructuring cost of 49 bps in FY26, 96 bps in Q4 FY26, 60 bps in Q3 FY26 and 41 bp s in Q2 FY26"
+      }
+    ]
+  },
+  {
+    "label": "3. YoY Revenue Growth (Q1 FY27)",
+    "question": "What was the year-over-year revenue growth in Q1 FY27?",
+    "answer": "The requested information is not available in the uploaded documents.",
+    "sources": [
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 10,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 6,
+        "quarter": "Q1 FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 9,
+        "quarter": "Q1 FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 22,
+        "quarter": "Q1 FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 10,
+        "quarter": "Q4 & FY26",
+        "distance": 0.7254,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 10]\nRevenue Growth YoY INR Services YoY INR\nExcludes the one-time impact of New Labour Codes: \u20b9956 Crores at EBIT and \u20b9719 Crores at Net Income in Q3 FY26 * EBIT M argin inclu des impact of restructuring cost of 65 bps in FY26, 122 bps in Q4 FY26, 81 bps in Q3 FY26 and 55 bps in Q2 FY26\n* Net Income Margin includes impact of restructuring cost of 49 bps in FY26, 96 bps in Q4 FY26, 60 bps in Q3 FY26 and 41 bp s in Q2 FY26"
+      },
+      {
+        "index": 2,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 6,
+        "quarter": "Q1 FY26",
+        "distance": 0.7323,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 6]\nQuarterly Performance Trends \u2013 \u20b9HCLTech Consolidated \n4,7955,3625,8215,4424,942\nJun'24Sep'24Dec'24Mar'25Jun'25\nEBIT\n4,2574,2354,5914,3073,843\nJun'24Sep'24Dec'24Mar'25Jun'25\nNet Income\n28,05728,86229,89030,24630,349\nJun'24Sep'24Dec'24Mar'25Jun'25\nIn \u20b9 CroresRevenues In \u20b9 Crores In \u20b9 Crores\n17.1%18.6%19.5%18.0%16.3%\nJun'24Sep'24Dec'24Mar'25Jun'25\nEBIT Margin\n15.2%14.7%15.4%14.2%12.7%\nJun'24Sep'24Dec'24Mar'25Jun'25\nNet Income Margin\n6.7%8.2%5.1%6.1%8.2%6.9%7.8%5.9%5.9%8.9%\nJun'24Sep'24Dec'24Mar'25Jun'25\nRevenue GrowthYoY INRServices YoY INR"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 9,
+        "quarter": "Q1 FY26",
+        "distance": 0.7439,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 9]\nwhich should be viewed independently of revenue and is not a forecast of future revenues. Growth in ARR may not always be reflected in Revenue growth. HCLSoftware Revenue Quarter Ended30-Jun-24 30-Sep-24 31-Dec-24 31-Mar-25 30-Jun-25Perpetual License Upfront & Others36 58 49 34 29Subscription & Support 282 267 329 295 282Professional Services 16 17 21 19 19Total Revenue 334 342 400 348 330\nHCLSoftware ARR Quarter Ended30-Jun-24 30-Sep-24 31-Dec-24 31-Mar-25 30-Jun-25ARR 1,014 1,049 1,022 1,033 1,057ARR Growth YoY CC (0.3%)0.6% (0.6%)1.8% 1.3%"
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 22,
+        "quarter": "Q1 FY26",
+        "distance": 0.7442,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 22]\nConstant Currency Reporting (Quarter ended)(Amount in $M)HCLTech Revenue 30-Jun-24 30-Sep-24 31-Dec-24 31-Mar-25 30-Jun-25Reported Revenue ($M) 3,364 3,445 3,533 3,498 3,545Growth % (CC)QoQ (1.6%) 1.6% 3.8% (0.8%) (0.8%)YoY 5.6% 6.2% 4.1% 2.9% 3.7%HCLTech Services RevenueReported Revenue ($M) 3,041 3,114 3,145 3,163 3,227Growth % (CC)QoQ (1.9%) 1.6% 2.2% 0.7% (0.1%)YoY 5.8% 5.9% 4.9% 2.7% 4.5%Average Rates for the QuarterUSD - INR 83.40 83.79 84.66 86.45 85.62GBP - USD 1.26 1.31 1.27 1.27 1.34EUR - USD 1.08 1.10 1.06 1.06 1.14USD - SEK 10.68 10.36 10.85 10.53 9.60AUD - USD 0.66 0.67 0.65 0.63 0.64"
+      }
+    ]
+  },
+  {
+    "label": "4. Demand Trends & Outlook",
+    "question": "What does the company say about demand trends or market outlook?",
+    "answer": "The requested information is not available in the uploaded documents.",
+    "sources": [
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 19,
+        "quarter": "Q1 FY26"
+      },
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 22,
+        "quarter": "Q4 & FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 19,
+        "quarter": "Q1 FY26",
+        "distance": 1.0978,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 19]\ntionally, and PEER INSIGHGTS is a registered trademark of Gartner, Inc. and/or its affiliates and are used herein with permission. All rights reserved Gartner Peer Insights content consists of the opinions of individual end users based on their own experiences, and should not be construed as statements of fact, nor do they represent the views of Gartner or its affiliates. Gartner does not endorse any vendor, product or service depicted in this content nor makes any warranties, expressed or implied, with respect to this content, about its accuracy or completeness, including any warranties of merchantability or fitness for a particular purpose. The Gartner content described herein (the \u201cGartner Content\u201d) represents research opinion or viewpoints published, as part of a syndicated subscription service, by Gartner, Inc. (\"Gartner\"), and is not a representation of fact. Gartner Content speaks as of its original publication date (and not as of the date of this Report), and the opinions expressed in the Gartner Content are subject to change without notice"
+      },
+      {
+        "index": 2,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 22,
+        "quarter": "Q4 & FY26",
+        "distance": 1.1004,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 22]\nf the opinions of Gartner\u2019s research organization and should not be construed as statements of fact. Gartner dis clai ms all warranties,  expressed or implied, with respect to this research, i ncluding any warranties of merchantability or fitness for a parti cular purpose.*The Gartner Peer Insights Customers\u2019 \nChoice badge is a trademark of Gartner, Inc. and/or its affiliates. All rights reserved. Gartner\u00ae Peer Insi ghtsTM content consi sts of the opinions of i ndividual \nend users based on their own experiences,  and should not be construed as statements of fact, nor do they represent the views of Gartner or its affiliates. \nGartner does not endorse any vendor, product or service depicted in this content nor makes any warranties,  expressed or impli ed, with respect to this \ncontent,  about its accuracy or completeness, including any warranti es of merchantability or fitness for a particular purpose.  Forrester does not endorse any \ncompany,  product, brand, or service included in its research publ i cations and does not advise any person to select the produc ts or service s of any company"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 19,
+        "quarter": "Q1 FY26",
+        "distance": 1.113,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 19]\nInsights\u2122 Voice of the Customer for:\u2022Cloud ERP Services (Peer Contributors, 30 May 2025)* \u2022Managed Network Services (Peer Contributors, 14 May 2025)* HCLSoftware\u2022Mentioned in The Static Application Security Testing Solutions Landscape, Q2 2025 by Forrester\u2022Positioned as a Strong Performer in the The Forrester Wave\u2122: Value Stream Management Solutions, Q2 2025\u2022Mentioned in The Digital Process Automation Software Landscape, Q2 2025 by Forrester\u2022Positioned as a Contender in The Forrester Wave\u2122: Low Code Wave Platforms for Professional Developers, Q2 2025\u2022Mentioned in The Real-Time Interaction Management Software Landscape, Q2 2025\u2022Positioned as a Leader in The Omdia Universe: No-Low-Pro AppDev Platforms, 2025Disclaimers: * GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally, and PEER INSIGHGTS is a registered trademark of Gartner, Inc. and/or its affiliates and are used herein with permission. All rights reserved"
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 19,
+        "quarter": "Q1 FY26",
+        "distance": 1.1148,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 19]\nginal publication date (and not as of the date of this Report), and the opinions expressed in the Gartner Content are subject to change without notice Forrester does not endorse any company, product, brand, or service included in its research publications and does not advise any person to select the products or services of any company or brand based on the ratings included in such publications. Information is based on the best available resources. Opinions reflect judgment at the time and are subject to change. For more information, read about Forrester\u2019s objectivity here."
+      }
+    ]
+  },
+  {
+    "label": "5. Fastest Growing Segment",
+    "question": "Which business segment showed the fastest growth rate?",
+    "answer": "The requested information is not available in the uploaded documents.",
+    "sources": [
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 13,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 10,
+        "quarter": "Q1 FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 8,
+        "quarter": "Q1 FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 13,
+        "quarter": "Q4 & FY26",
+        "distance": 0.9505,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 13]\nServices Revenue Mix and Growth\nBy Geographies \nQuarter Ended Year Ended\nDetails 31-Mar-25 31-Dec-25 31-Mar-26 YoY CC Growth 31-Mar-25 31-Mar-26 YoY CC Growth\nUSA 57.4% 56.3% 56.3% 4.9% 58.8% 56.3% 2.3%\nEurope 27.5% 27.7% 27.1% (2.9%) 26.6% 27.8% 4.5%\nROW 12.0% 12.8% 13.7% 16.6% 11.3% 12.7% 17.8%\nIndia 3.1% 3.3% 2.9% 5.3% 3.3% 3.2% 5.7%\nHCLTech Services 100.0% 100.0% 100.0% 4.2% 100.0% 100.0% 4.8%\nBy Verticals\nQuarter Ended Year Ended\nDetails 31-Mar-25 31-Dec-25 31-Mar-26 YoY CC Growth 31-Mar-25 31-Mar-26 YoY CC Growth\nFinancial Services 21.1% 21.1% 21.4% 4.3% 20.7% 21.5% 7.5%\nManufacturing 18.6% 18.8% 18.6% 3.3% 19.1% 18.6% 0.5%\nTechnology and Services 13.4% 14.2% 14.8% 17.8% 13.2% 14.3% 15.0%\nLifesciences & Healthcare 14.7% 14.4% 14.2% 1.6% 15.5% 14.4% (1.8%)\nTelecommunications, Media, \nPublishing & Entertainment 13.9% 12.5% 12.1% (8.6%) 12.6% 12.6% 5.2%\nRetail & CPG 9.7% 9.9% 9.7% 3.5% 9.8% 9.7% 3.6%\nPublic Services# 8.6% 9.1% 9.2% 10.7% 8.9% 8.9% 4.6%"
+      },
+      {
+        "index": 2,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 10,
+        "quarter": "Q1 FY26",
+        "distance": 0.9604,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 10]\nServices Revenue Mix and Growth for Quarter ended 30-Jun-25Services Revenue down 0.1% QoQ & up 4.5% YoY in Constant Currency\nBy Verticals\n# Public Services include Energy & Utilities, Travel - Transport - Logistics and Government.\nDetails 30-Jun-24 31-Mar-25 30-Jun-25 YoY CC GrowthUSA 59.6% 57.4% 56.5% 0.5%Europe 25.9% 27.5% 28.3% 9.6%India 3.5% 3.1% 3.3% 1.3%ROW 11.0% 12.0% 11.9% 15.0%\nBy Geographies \nDetails 30-Jun-24 31-Mar-25 30-Jun-25 YoY CC GrowthFinancial Services 21.0% 21.1% 21.6% 6.8%Manufacturing 19.4% 18.6% 18.6% (1.0%)Lifesciences & Healthcare15.9% 14.7% 14.5% (4.0%)Technology and Services13.0% 13.4% 14.0% 13.7%Telecommunications, Media, Publishing & Entertainment12.2% 13.9% 13.1% 13.0%Retail & CPG 9.4% 9.7% 9.7% 8.2%Public Services# 9.1% 8.6% 8.5% (2.4%)"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 8,
+        "quarter": "Q1 FY26",
+        "distance": 0.9738,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 8]\nSegment-wise Highlights for the Quarter ended 30-Jun-25Revenue Mix & Growth30-Jun-24 31-Mar-25 30-Jun-25 YoY CC GrowthQoQ CC GrowthIT and Business Services (A)74.5% 73.3% 74.0% 3.0% 0.0%Engineering and R&D Services (B)15.9% 17.1% 17.0% 11.8% (0.5%)Services (A + B)90.4% 90.4% 91.0% 4.5% (0.1%)HCLSoftware (C)9.9% 9.9% 9.3% (3.0%) (7.1%)Inter-segment (D)(0.3%) (0.4%) (0.3%)Total (A + B + C + D)100.0%100.0%100.0%3.7% (0.8%)EBIT Margin 30-Jun-24 31-Mar-25 30-Jun-25 YoY BPS changeQoQ BPS changeIT and Business Services16.6% 17.0% 15.1% (150) (183)Engineering and R&D Services16.7% 17.9% 17.7% 102 (19)Services 16.7% 17.1% 15.6% (103) (152)HCLSoftware20.5% 24.3% 22.4% 186 (190)Total 17.1% 17.9% 16.3% (78) (161)LTM ROIC 30-Jun-24 31-Mar-25 30-Jun-25HCLTech Services 42.8% 45.5% 45.2%HCLSoftware 16.1% 19.9% 20.8%HCLTech 34.6% 37.9% 38.1%\u2022Inter-segment revenue is related to products and services of HCLSoftware used by Services business in rendering services to their customers.\u2022Estimated effective"
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 13,
+        "quarter": "Q4 & FY26",
+        "distance": 0.9919,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 13]\nainment 13.9% 12.5% 12.1% (8.6%) 12.6% 12.6% 5.2%\nRetail & CPG 9.7% 9.9% 9.7% 3.5% 9.8% 9.7% 3.6%\nPublic Services# 8.6% 9.1% 9.2% 10.7% 8.9% 8.9% 4.6% HCLTech Services 100.0% 100.0% 100.0% 4.2% 100.0% 100.0% 4.8%\n# Public Services include Energy & Utilities, Travel - Transport - Logistics and Government."
+      }
+    ]
+  },
+  {
+    "label": "6. Operating Margin Trend",
+    "question": "How has the operating margin trended over recent quarters?",
+    "answer": "The operating margin, also referred to as the EBIT margin, has shown the following trend over recent quarters:\n\n- March 2025: 17.9%\n- June 2025: 16.3%\n- September 2025: 17.5% (includes impact of restructuring cost)\n- December 2025: 18.6% (includes impact of restructuring cost)\n- March 2026: 16.5% (includes impact of restructuring cost)\n\nThis indicates some fluctuations in the operating margin over the quarters, with a peak in December 2025 and a decline by March 2026.",
+    "sources": [
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 9,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 10,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 5,
+        "quarter": "Q1 FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 9,
+        "quarter": "Q4 & FY26",
+        "distance": 0.9213,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 9]\n17.9%\n16.3%\n18.0%\n19.4%\n17.7%\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nEBIT Margin\n17.9%\n16.3%\n17.5%*\n18.6%*\n16.5%*\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nEBIT Margin\n14.2%\n12.7% 13.8% 14.8% 14.2%\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nNet Income Margin\n14.2%\n12.7% 13.3%*\n14.2%* 13.2%*\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nNet Income Margin\nQuarterly Performance Trends \u2013$\nHCLTech Consolidated \n626\n578\n637\n704\n607\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nEBIT\n495\n450\n486\n537\n486\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nNet Income\n3,498 3,545\n3,644\n3,793\n3,682\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nIn $M\nRevenues\nIn $M In $M\n2.9% 3.7% 4.6% 4.8%\n2.4%\n2.7%\n4.5% 5.5% 5.0% 4.2%\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nRevenue Growth YoY CC Services YoY CC\n* EBIT Margin includes impact of restructuring cost of 65 bps in FY26, 122 bps in Q4 FY26, 81 bps in Q3 FY26 and 55 bps in Q2 FY26\nExcludes the one-time impact of New Labour Codes: $109M at EBIT and $82M at Net Income in Q3 FY26"
+      },
+      {
+        "index": 2,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 9,
+        "quarter": "Q4 & FY26",
+        "distance": 0.9469,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 9]\nin Q4 FY26, 81 bps in Q3 FY26 and 55 bps in Q2 FY26\nExcludes the one-time impact of New Labour Codes: $109M at EBIT and $82M at Net Income in Q3 FY26 * Net Income Margin includes impact of restructuring cost of 49 bps in FY26, 96 bps in Q4 FY26, 60 bps in Q3 FY26 and 41 bp s in Q2 FY26"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 10,
+        "quarter": "Q4 & FY26",
+        "distance": 0.9522,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 10]\n17.9%\n16.3%\n17.9%\n19.4%\n17.7%\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nEBIT Margin\n18.0%\n16.3%\n17.4%*\n18.6%*\n16.5%*\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nEBIT Margin\n14.2%\n12.7% 13.8% 14.8% 14.2%\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nNet Income Margin\n14.2%\n12.7% 13.3%*\n14.2%* 13.2%*\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nNet Income Margin\nQuarterly Performance Trends \u2013 \u20b9\nHCLTech Consolidated \n5,442\n4,942\n5,550\n6,285\n5,620\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nEBIT\n4,307\n3,843\n4,235\n4,795\n4,488\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nNet Income\n30,246 30,349\n31,942\n33,872 33,981\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nIn \u20b9 Crores\nRevenues\nIn \u20b9 Crores In \u20b9 Crores\n6.1%\n8.2%\n10.7%\n13.3% 12.3%\n5.9%\n8.9%\n11.6%\n13.5% 14.2%\nMar'25 Jun'25 Sep'25 Dec'25 Mar'26\nRevenue Growth YoY INR Services YoY INR\nExcludes the one-time impact of New Labour Codes: \u20b9956 Crores at EBIT and \u20b9719 Crores at Net Income in Q3 FY26"
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 5,
+        "quarter": "Q1 FY26",
+        "distance": 0.9591,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 5]\nQuarterly Performance Trends \u2013 $HCLTech Consolidated \n575640690626578\nJun'24Sep'24Dec'24Mar'25Jun'25\nEBIT\n17.1%18.6%19.5%17.9%16.3%\nJun'24Sep'24Dec'24Mar'25Jun'25\nEBIT Margin\n14.7%14.7%15.4%14.2%12.7%\nJun'24Sep'24Dec'24Mar'25Jun'25\nNet Income Margin\n3,3643,4453,5333,4983,545\nJun'24Sep'24Dec'24Mar'25Jun'25\nIn $MRevenues In $M\n5.6%6.2%4.1%2.9%3.7%\n5.8%5.9%4.9%2.7%4.5%\nJun'24Sep'24Dec'24Mar'25Jun'25\nRevenue GrowthYoY CCServices YoY CC\n496506544495450\nJun'24Sep'24Dec'24Mar'25Jun'25\nNet IncomeIn $M"
+      }
+    ]
+  },
+  {
+    "label": "7. Dividends / Buybacks",
+    "question": "Were any dividends or share buybacks announced?",
+    "answer": "The requested information is not available in the uploaded documents.",
+    "sources": [
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 27,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 35,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 4,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 24,
+        "quarter": "Q4 & FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 27,
+        "quarter": "Q4 & FY26",
+        "distance": 0.9894,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 27]\nQuarterly Results \nAnnexure"
+      },
+      {
+        "index": 2,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 35,
+        "quarter": "Q4 & FY26",
+        "distance": 1.0005,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 35]\n427\nPayments for Acquisitions (2,032) (160) (159) (241) (17) (17)\nDividend paid (16,250) (14,618) (3,246) (1,922) (1,648) (350)\nGross Cash & Net Cash In \u20b9 Crores In $M\nFor Year Ended \nMarch 2025\nFor Year Ended \nMarch 2026\nFor Year Ended \nMarch 2025\nFor Year Ended \nMarch 2026\nCash & Cash Equivalents 8,245 8,265 964 872\nFixed Deposits 15,225 18,222 1,781 1,921\nInvestment Securities 7,473 6,960 874 734\nGross Cash 30,943 33,447 3,619 3,527\nLess: Borrowings 2,291 159 268 17\nNet Cash 28,652 33,288 3,351 3,510"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 4,
+        "quarter": "Q4 & FY26",
+        "distance": 1.0108,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 4]\nof dividend pay-out\n3\nBookings \n\u2022 TCV (New Deal wins) at $1,936M\n4\nPeople  \n\u2022 Total People Count at 227,181; Net addition: 802\n\u2022 Added 1,712 freshers \u2022 LTM Attrition at 12.5%, (down from 13.0% in Q4 of last year)\n5\nESG\n\u2022 HCLT ech has been included in the S&P Global Sustainability \nYearbook 2026 for the 4th year in a row. \n\u2022 HCLT ech was recognized as one of the World\u2019s Most Ethical \nCompanies\u00ae by Ethisphere for the 3rd consecutive year .\n\u2022 HCLT ech ranked #2 in Perpetual Capital \u2013 Hurun India \nImpact 50, 2026."
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 24,
+        "quarter": "Q4 & FY26",
+        "distance": 1.0153,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 24]\nAnnual Results Annexure"
+      }
+    ]
+  },
+  {
+    "label": "8. Top Risks & Challenges",
+    "question": "What are the top risks or challenges highlighted in the releases?",
+    "answer": "The requested information is not available in the uploaded documents.",
+    "sources": [
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 2,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 2,
+        "quarter": "Q1 FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 2,
+        "quarter": "Q4 & FY26",
+        "distance": 1.0929,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 2]\nSafe Harbor Statement \nCertain statements in this release are forward-looking statements, which involve a number of risks, uncertainties, assumptions and other factors that could cause actual \nresults to differ materially from those in such forward-looking statements. All statements, other than statements of historical fact are statements that could be deemed \nforward looking statements, including but not limited to the statements containing the words 'planned' , 'expects', 'believes' , 'strategy', 'opportunity' , 'anticipates' , 'hopes' or \nother similar words. The risks and uncertainties relating to these statements include, but are not limited to, risks and uncertainties regarding impact of pending regulatory \nproceedings, fluctuations in earnings, our ability to manage growth, intense competition in IT services, Business Process Outsourcing and consulting services including"
+      },
+      {
+        "index": 2,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 2,
+        "quarter": "Q1 FY26",
+        "distance": 1.1265,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 2]\no the statements containing the words 'planned' , 'expects' , 'believes' , 'strategy' , 'opportunity' , 'anticipates' , 'hopes' or other similar words The risks and uncertainties relating to these statements include, but are not limited to, risks and uncertainties regarding impact of pending regulatory proceedings, fluctuations in earnings, our ability to manage growth, intense competition in IT services, Business Process Outsourcing and consulting services including those factors which may affect our cost advantage, wage increases in India, customer acceptances of our services, products and fee structures, our ability to attract and retain highly skilled professionals, our ability to integrate acquired assets in a cost effective and timely manner, time and cost overruns on fixed-price, fixed-time frame contracts, client concentration, restrictions on immigration, our ability to manage our international operations, reduced demand for technology in our key focus areas, disruptions in telecommunication networks, our ability to successfully complete and integrate potential acquisitions, the success of our brand development efforts,"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 2,
+        "quarter": "Q1 FY26",
+        "distance": 1.1479,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 2]\nn telecommunication networks, our ability to successfully complete and integrate potential acquisitions, the success of our brand development efforts, liability for damages on our service contracts, the success of the companies / entities in which we have made strategic investments, withdrawal of governmental fiscal incentives, political instability, legal restrictions on raising capital or acquiring companies outside India, and unauthorized use of our intellectual property, other risks, uncertainties and general economic conditions affecting our industry"
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 2,
+        "quarter": "Q4 & FY26",
+        "distance": 1.1625,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 2]\nmages on our service contracts, the success of the companies / entities in which we have made strategic investments, withdrawal of governmental fiscal incentives, political instability, legal restrictions on raising capital or acquiring companies outside India, and unauthorized use of our intellectual property , other risks, \nuncertainties and general economic conditions affecting our industry. There can be no assurance that the forward-looking statements made herein will prove to be \naccurate, and issuance of such forward looking statements should not be regarded as a representation by the Company or any other person that the objective and plans \nof the Company will be achieved. All forward-looking statements made herein are based on information presently available to the management of the Company and the \nCompany does not undertake to update any forward-looking statement that may be made from time to time by or on behalf of the Company."
+      }
+    ]
+  },
+  {
+    "label": "9. 3-Line Summary",
+    "question": "Provide a 3-line summary of overall performance across quarters.",
+    "answer": "The requested information is not available in the uploaded documents.",
+    "sources": [
+      {
+        "file": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page": 2,
+        "quarter": "Q1 FY27"
+      },
+      {
+        "file": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page": 17,
+        "quarter": "Q1 FY27"
+      },
+      {
+        "file": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page": 6,
+        "quarter": "Q1 FY27"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 5,
+        "quarter": "Q1 FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page_number": 2,
+        "quarter": "Q1 FY27",
+        "distance": 0.8646,
+        "text": "[Document: Financial-Results-for-the-quarter-ended-June-30-2026.pdf | Period: Q1 FY27 | Page 2]\n74,143 \n18,422 \n869 \n4,355 \n8,218 \n108,616 \n23,058 \n956 \n22,102 \n5,105 \n345 \n5,450 \n16,652 \n(559) \n148 \n3,633 \n487 \n3,709 \n20,361 \n16,642 \n10 \n16,652 3,705 \n4 \n3,709 \n20,347 \n14 \n20,361 \n543 \n74,622 \n61.46 \n61.36 \n54 \n54"
+      },
+      {
+        "index": 2,
+        "file_name": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page_number": 17,
+        "quarter": "Q1 FY27",
+        "distance": 0.8727,
+        "text": "[Document: Financial-Results-for-the-quarter-ended-June-30-2026.pdf | Period: Q1 FY27 | Page 17]\n74,143 \n18,422 \n869 \n4,355 \n8,218 \n108,616 \n23,058 \n956 \n22,102 \n5,105 \n345 \n5,450 \n16,652 \n(559) \n148 \n3,633 \n487 \n3,709 \n20,361 \n16,642 \n10 \n16,652 3,705 \n4 \n3,709 \n20,347 \n14 \n20,361 \n543 \n74,622 \n61.46 \n61.36 \n54 \n54"
+      },
+      {
+        "index": 3,
+        "file_name": "Financial-Results-for-the-quarter-ended-June-30-2026.pdf",
+        "page_number": 6,
+        "quarter": "Q1 FY27",
+        "distance": 0.9175,
+        "text": "[Document: Financial-Results-for-the-quarter-ended-June-30-2026.pdf | Period: Q1 FY27 | Page 6]\nof the Listing Regulations, to the extent applicable.4. The Statement includes the results of the entities mentioned in Annexure I to the Statement:5 Attention is drawn to the fact that the figures for the three months ended 31 March 2026 as reported in the Statement are the balancing figures between audited figures in respect of the full previous financial year and the published year to date figures up to the third quarter of the previous financial year. The figures up to the end of the third quarter of previous financial year had only been reviewed and not subjected to audit."
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 5,
+        "quarter": "Q1 FY26",
+        "distance": 0.9187,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 5]\nQuarterly Performance Trends \u2013 $HCLTech Consolidated \n575640690626578\nJun'24Sep'24Dec'24Mar'25Jun'25\nEBIT\n17.1%18.6%19.5%17.9%16.3%\nJun'24Sep'24Dec'24Mar'25Jun'25\nEBIT Margin\n14.7%14.7%15.4%14.2%12.7%\nJun'24Sep'24Dec'24Mar'25Jun'25\nNet Income Margin\n3,3643,4453,5333,4983,545\nJun'24Sep'24Dec'24Mar'25Jun'25\nIn $MRevenues In $M\n5.6%6.2%4.1%2.9%3.7%\n5.8%5.9%4.9%2.7%4.5%\nJun'24Sep'24Dec'24Mar'25Jun'25\nRevenue GrowthYoY CCServices YoY CC\n496506544495450\nJun'24Sep'24Dec'24Mar'25Jun'25\nNet IncomeIn $M"
+      }
+    ]
+  },
+  {
+    "label": "10. Trap Question (Refusal Test)",
+    "question": "What was C Vijayakumar's personal shareholding percentage in HCLTech in 2015?",
+    "answer": "The requested information is not available in the uploaded documents.",
+    "sources": [
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 29,
+        "quarter": "Q1 FY26"
+      },
+      {
+        "file": "hcltech-q4-fy26-investor-release.pdf",
+        "page": 36,
+        "quarter": "Q4 & FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 4,
+        "quarter": "Q1 FY26"
+      },
+      {
+        "file": "hcltech-q1-fy26-investor-release.pdf",
+        "page": 6,
+        "quarter": "Q1 FY26"
+      }
+    ],
+    "chunks": [
+      {
+        "index": 1,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 29,
+        "quarter": "Q1 FY26",
+        "distance": 0.8403,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 29]\nAbout HCLTechHCLTech is a global technology company, home to more than 223,000 people across 60 countries, delivering industry-leading capabilities centered around digital, engineering, cloud and AI, powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, High Tech, Semiconductor, Telecom and Media, Retail and CPG and Public Services. Consolidated revenues as of 12 months ending June 2025 totaled $14.0 billion. To learn how we can supercharge progress for you, visit hcltech.com. \nContact DetailsInvestor RelationsCorporate CommunicationsNitin Mohtanitin.mohta@hcltech.com+91-120-6126000 Ashutosh Sharmaashutosh.sharma@hcltech.com+91-120-6126000"
+      },
+      {
+        "index": 2,
+        "file_name": "hcltech-q4-fy26-investor-release.pdf",
+        "page_number": 36,
+        "quarter": "Q4 & FY26",
+        "distance": 0.8448,
+        "text": "[Document: hcltech-q4-fy26-investor-release.pdf | Period: Q4 & FY26 | Page 36]\nAbout HCLTech\nHCLTech is a global technology  company, home to more than 227,000 people across 60 countries, \ndelivering industry-leading capabilities  centered around AI, digital, engineering,  cloud and software, \npowered by a broad portfolio of technology  services and products. We work with clients across all major \nverticals, providing industry solutions for Financial Services, Manufacturing,  Life Sciences and \nHealthcare, Technology & Services, Semiconductor, Telecom and Media, Retail and CPG, Mobility and \nPublic Services. Consolidated  revenues as of 12 months ending March 2026 totaled $14.7 billion. To \nlearn how we can supercharge progress for you, visit hcltech.com.\nContact Details\nInvestor Relations Corporate Communications\nNitin Mohta\nnitin.mohta@hcltech.com\n+91-120-6126000 \nAshutosh Sharma\nashutosh.sharma@hcltech.com\n+91-120-6126000"
+      },
+      {
+        "index": 3,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 4,
+        "quarter": "Q1 FY26",
+        "distance": 0.8662,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 4]\nignificant value creators to our clients. We also remain intensely focused on the ethical deployment of AI and maximizing its positive social impact.\u201d Shiv WaliaChief Financial OfficerHCLTechRoshniNadarMalhotraChairpersonHCLTech CVijayakumarCEO & Managing DirectorHCLTech\n \u201cHCLTech Q1 FY26 INR revenue grew an impressive 8.2% YoY. EBIT for the quarter came in at \u20b94,942 Crores and Net Income (NI) at \u20b93,843 Crores and at 16.3% and 12.7% of revenue respectively. Our cash generation remains robust with OCF/NI at 129% and FCF/NI at 121%, reflecting the underlying strength of our business model. Our commitment to capital efficiency has resulted in LTM ROIC improving for the company by 353 bps YoY to 38.1% and for Services business by 236 bps YoY to 45.2%.\u201d"
+      },
+      {
+        "index": 4,
+        "file_name": "hcltech-q1-fy26-investor-release.pdf",
+        "page_number": 6,
+        "quarter": "Q1 FY26",
+        "distance": 0.8897,
+        "text": "[Document: hcltech-q1-fy26-investor-release.pdf | Period: Q1 FY26 | Page 6]\nQuarterly Performance Trends \u2013 \u20b9HCLTech Consolidated \n4,7955,3625,8215,4424,942\nJun'24Sep'24Dec'24Mar'25Jun'25\nEBIT\n4,2574,2354,5914,3073,843\nJun'24Sep'24Dec'24Mar'25Jun'25\nNet Income\n28,05728,86229,89030,24630,349\nJun'24Sep'24Dec'24Mar'25Jun'25\nIn \u20b9 CroresRevenues In \u20b9 Crores In \u20b9 Crores\n17.1%18.6%19.5%18.0%16.3%\nJun'24Sep'24Dec'24Mar'25Jun'25\nEBIT Margin\n15.2%14.7%15.4%14.2%12.7%\nJun'24Sep'24Dec'24Mar'25Jun'25\nNet Income Margin\n6.7%8.2%5.1%6.1%8.2%6.9%7.8%5.9%5.9%8.9%\nJun'24Sep'24Dec'24Mar'25Jun'25\nRevenue GrowthYoY INRServices YoY INR"
+      }
+    ]
+  }
+]
