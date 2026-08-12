@@ -1,6 +1,6 @@
 {
   "buildCommand": "pnpm --filter @workspace/finance-rag run build",
-  "outputDirectory": "dist/public",
+  "outputDirectory": "artifacts/finance-rag/dist/public",
   "framework": "vite",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
