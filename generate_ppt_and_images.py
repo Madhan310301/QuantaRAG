@@ -528,14 +528,14 @@ def create_ppt_presentation():
             img_height = Inches(2.2)
             
             image_names = [
-                "panel_1_document_upload.png",
-                "panel_2_quarter_metadata.png",
-                "panel_3_chunking_window.png",
-                "panel_4_vector_store.png",
-                "panel_5_question_desk.png",
-                "panel_6_grounded_answer.png",
-                "panel_7_debug_inspector.png",
-                "panel_8_saved_research.png"
+                "screen_1_workspace_empty.png",
+                "screen_2_staged_queue.png",
+                "screen_3_indexing_complete.png",
+                "screen_4_metadata_inspector.png",
+                "screen_5_grounded_qa_answer.png",
+                "screen_6_sample_questions.png",
+                "screen_7_documents_library.png",
+                "screen_8_saved_research.png"
             ]
             
             for idx, iname in enumerate(image_names):

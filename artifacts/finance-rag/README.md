@@ -128,18 +128,18 @@ flowchart TD
 
 ## 🖼️ Visual Walkthrough
 
-The workspace ships with 8 core visual screenshot modules demonstrating the end-to-end system flow:
+The workspace ships with 8 core visual UI screenshot modules:
 
-| # | Module Name | Screenshot Preview |
+| # | Module / State | Interface Screenshot |
 | :---: | :--- | :--- |
-| **1** | **Document Upload & Staging Panel** | ![Panel 1](../../ppt_screenshots/panel_1_document_upload.png) |
-| **2** | **Quarter Metadata Extraction & Tagging** | ![Panel 2](../../ppt_screenshots/panel_2_quarter_metadata.png) |
-| **3** | **1000-Char Chunking & Overlap Window Viewer** | ![Panel 3](../../ppt_screenshots/panel_3_chunking_window.png) |
-| **4** | **Vector Store Persistence Engine (ChromaDB)** | ![Panel 4](../../ppt_screenshots/panel_4_vector_store.png) |
-| **5** | **Natural Language Financial Question Desk** | ![Panel 5](../../ppt_screenshots/panel_5_question_desk.png) |
-| **6** | **Grounded Response & Page Citations** | ![Panel 6](../../ppt_screenshots/panel_6_grounded_answer.png) |
-| **7** | **Top-4 Retrieved Context Debug Inspector** | ![Panel 7](../../ppt_screenshots/panel_7_debug_inspector.png) |
-| **8** | **Saved Research Log & Document Library** | ![Panel 8](../../ppt_screenshots/panel_8_saved_research.png) |
+| **1** | **QuantaRAG Workspace Home (Initial State)** | ![Workspace Home](../../ppt_screenshots/screen_1_workspace_empty.png) |
+| **2** | **PDF Document Queue & Staging** | ![Staged Queue](../../ppt_screenshots/screen_2_staged_queue.png) |
+| **3** | **ChromaDB Vector Indexing Complete** | ![Indexing Complete](../../ppt_screenshots/screen_3_indexing_complete.png) |
+| **4** | **Document Metadata Inspector Modal** | ![Metadata Inspector](../../ppt_screenshots/screen_4_metadata_inspector.png) |
+| **5** | **Grounded Q&A Response & Page Citations** | ![Grounded Answer](../../ppt_screenshots/screen_5_grounded_qa_answer.png) |
+| **6** | **Preset Financial Sample Questions** | ![Sample Questions](../../ppt_screenshots/screen_6_sample_questions.png) |
+| **7** | **Corpus Document Library View (`/documents`)** | ![Documents Library](../../ppt_screenshots/screen_7_documents_library.png) |
+| **8** | **Saved Research Stream Log (`/saved`)** | ![Saved Research](../../ppt_screenshots/screen_8_saved_research.png) |
 
 ---
 
