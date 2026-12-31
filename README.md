@@ -41,7 +41,7 @@ All the answers were written down by hand from the PDFs before the app was asked
 
 The American filings come from [FinanceBench](https://github.com/patronus-ai/financebench) and are not included here.
 
-Run the first test yourself with `pnpm --filter @workspace/finance-rag run accuracy`.
+Run the first test yourself with `npx pnpm@10 --filter @workspace/finance-rag run accuracy`.
 
 ## How it works
 
@@ -68,14 +68,18 @@ The engine is plain TypeScript in [`artifacts/finance-rag/src/engine`](artifacts
 
 ## Run it
 
-You need Node.js 22 and pnpm.
+You need [Git](https://git-scm.com) and [Node.js 22](https://nodejs.org) or newer.
 
 ```bash
-pnpm install
-pnpm --filter @workspace/finance-rag run dev
+git clone https://github.com/Madhan310301/QuantaRAG.git
+cd QuantaRAG
+npx pnpm@10 install
+npx pnpm@10 --filter @workspace/finance-rag run dev
 ```
 
-Then open http://localhost:5173. To test, run `pnpm --filter @workspace/finance-rag run test`.
+Then open http://localhost:5173. Press Ctrl+C in the terminal to stop it.
+
+To test, run `npx pnpm@10 --filter @workspace/finance-rag run test`.
 
 The site is static, so it can be hosted free. `vercel.json` is already set up for Vercel.
 
