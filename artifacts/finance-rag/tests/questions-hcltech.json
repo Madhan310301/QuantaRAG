@@ -1,0 +1,355 @@
+[
+ {
+  "ask": "What was the total revenue reported in Q1 FY27?",
+  "value": 34579,
+  "page": 2
+ },
+ {
+  "ask": "What was HCLTech's revenue in the most recent quarter?",
+  "value": 34579,
+  "page": 2
+ },
+ {
+  "ask": "revenue in Q4 FY26",
+  "value": 33981
+ },
+ {
+  "ask": "What were sales in the December 2025 quarter?",
+  "value": 33872
+ },
+ {
+  "ask": "What was HCLTech's turnover in FY26?",
+  "value": 130144
+ },
+ {
+  "ask": "revenue FY25",
+  "value": 117055
+ },
+ {
+  "ask": "standalone revenue Q1 FY27",
+  "value": 14337,
+  "page": 4
+ },
+ {
+  "ask": "Revenue in US dollars for Q4 FY26",
+  "value": 3682
+ },
+ {
+  "ask": "What was the net income (PAT) for the most recent quarter?",
+  "value": [
+   4626,
+   4624
+  ],
+  "page": 2
+ },
+ {
+  "ask": "net profit in Q4 FY26",
+  "value": [
+   4488,
+   4490
+  ]
+ },
+ {
+  "ask": "profit after tax for the quarter ended 30 June 2025",
+  "value": [
+   3843,
+   3844
+  ]
+ },
+ {
+  "ask": "profit before tax Q1 FY27",
+  "value": 6108
+ },
+ {
+  "ask": "What was EBIT in Q4 FY26?",
+  "value": 5620
+ },
+ {
+  "ask": "EBITDA Q1 FY26",
+  "value": 6035
+ },
+ {
+  "ask": "What was the EBIT margin for Q4 FY26?",
+  "value": 16.5
+ },
+ {
+  "ask": "operating margin in FY26",
+  "value": 17.2
+ },
+ {
+  "ask": "net income margin Q4 FY26",
+  "value": 13.2
+ },
+ {
+  "ask": "diluted EPS Q1 FY27",
+  "value": 17.06,
+  "page": 2
+ },
+ {
+  "ask": "basic earnings per share in Q1 FY27",
+  "value": 17.09,
+  "page": 2
+ },
+ {
+  "ask": "What is the company's ROIC?",
+  "value": 40.3
+ },
+ {
+  "ask": "What was HCLSoftware's ROIC in Q4 FY26?",
+  "value": 22.6
+ },
+ {
+  "ask": "free cash flow in FY26",
+  "value": 18553
+ },
+ {
+  "ask": "operating cash flow FY25",
+  "value": 22261
+ },
+ {
+  "ask": "cash and cash equivalents March 2026",
+  "value": 8265
+ },
+ {
+  "ask": "total borrowings at March 2026",
+  "value": 159
+ },
+ {
+  "ask": "total assets March 2026",
+  "value": 116258
+ },
+ {
+  "ask": "employee benefits expense Q1 FY27",
+  "value": 19692,
+  "page": 2
+ },
+ {
+  "ask": "depreciation Q1 FY27",
+  "value": 1039,
+  "page": 2
+ },
+ {
+  "ask": "other income Q4 FY26",
+  "value": [
+   322,
+   210
+  ]
+ },
+ {
+  "ask": "tax expense Q1 FY27",
+  "value": 1482
+ },
+ {
+  "ask": "What was HCLTech's attrition rate last quarter?",
+  "value": 12.5,
+  "page": 18
+ },
+ {
+  "ask": "How many employees does HCLTech have?",
+  "value": 227181
+ },
+ {
+  "ask": "How many freshers were added in Q4 FY26?",
+  "value": 1712,
+  "page": 18
+ },
+ {
+  "ask": "What percentage of employees are women?",
+  "value": 29.6,
+  "page": 18
+ },
+ {
+  "ask": "HCLSoftware ARR in Q4 FY26",
+  "value": 1045,
+  "page": 12
+ },
+ {
+  "ask": "HCLSoftware revenue Q1 FY27",
+  "value": 2960,
+  "page": 3
+ },
+ {
+  "ask": "Engineering and R&D services revenue Q1 FY27",
+  "value": [
+   5699,
+   5690
+  ],
+  "page": 3
+ },
+ {
+  "ask": "Europe revenue share Q4 FY26",
+  "value": 27.1,
+  "page": 13
+ },
+ {
+  "ask": "top 10 clients contribution Q4 FY26",
+  "value": 19.1,
+  "page": 14
+ },
+ {
+  "ask": "days sales outstanding",
+  "value": 61,
+  "page": 14
+ },
+ {
+  "ask": "What was the year-over-year revenue growth in Q1 FY27?",
+  "change": 13.9
+ },
+ {
+  "ask": "How much did revenue grow QoQ in Q1 FY27?",
+  "change": 1.8
+ },
+ {
+  "ask": "How does net profit in Q4 FY26 compare to Q3 FY26?",
+  "change": -6.4
+ },
+ {
+  "ask": "Did net profit increase year on year in Q1 FY27?",
+  "change": 20.3
+ },
+ {
+  "ask": "revenue FY26 vs FY25",
+  "change": 11.2
+ },
+ {
+  "ask": "How did ROIC change YoY?",
+  "change": 2.4
+ },
+ {
+  "ask": "Which business segment grew fastest?",
+  "top": "IT and Business Services"
+ },
+ {
+  "ask": "Which vertical grew slowest in Q4 FY26?",
+  "top": "Telecommunications, Media, Publishing & Entertainment"
+ },
+ {
+  "ask": "Which geography is the largest?",
+  "top": "USA"
+ },
+ {
+  "ask": "How has the EBIT margin trended over recent quarters?",
+  "trend": [
+   17.1,
+   18.6,
+   19.5,
+   18.0,
+   16.3,
+   18.6,
+   16.5
+  ]
+ },
+ {
+  "ask": "Show the revenue trend by quarter",
+  "trend": [
+   28057,
+   28862,
+   29890,
+   30246,
+   30349,
+   31942,
+   33872,
+   33981,
+   34579
+  ]
+ },
+ {
+  "ask": "What dividend was declared in Q1 FY27?",
+  "quote": "Rs. 12"
+ },
+ {
+  "ask": "What is the record date for the dividend?",
+  "quote": "July 17, 2026"
+ },
+ {
+  "ask": "TCV of new deal wins in Q4 FY26",
+  "quote": "1,936M"
+ },
+ {
+  "ask": "What does the company say about demand?",
+  "quote": "uncertain demand"
+ },
+ {
+  "ask": "What is the FY27 guidance for company revenue growth?",
+  "quote": "1.0% - 4.0%"
+ },
+ {
+  "ask": "What is HCLTech's stock price target set by analysts?",
+  "refuse": true
+ },
+ {
+  "ask": "What was C Vijayakumar's personal shareholding in 2015?",
+  "refuse": true
+ },
+ {
+  "ask": "What was Infosys revenue in Q1 FY27?",
+  "refuse": true
+ },
+ {
+  "ask": "revenue in Q3 FY28",
+  "refuse": true
+ },
+ {
+  "ask": "What is the CEO's salary?",
+  "refuse": true
+ },
+ {
+  "ask": "standalone net profit Q1 FY27",
+  "refuse": true
+ },
+ {
+  "ask": "What was the attrition rate in Q1 FY27?",
+  "refuse": true
+ },
+ {
+  "ask": "How many offices does HCLTech own in Brazil?",
+  "refuse": true
+ },
+ {
+  "ask": "What is the promoter holding percentage?",
+  "refuse": true
+ },
+ {
+  "ask": "What was the EBITDA in Q1 FY27?",
+  "refuse": true
+ },
+ {
+  "ask": "services margin Q4 FY26",
+  "value": 16.2,
+  "page": 11
+ },
+ {
+  "ask": "net cash March 2026",
+  "value": 33288,
+  "page": 35
+ },
+ {
+  "ask": "net income in dollars Q3 FY26",
+  "value": 537
+ },
+ {
+  "ask": "India revenue share Q4 FY26",
+  "value": 2.9,
+  "page": 13
+ },
+ {
+  "ask": "Which vertical is the largest?",
+  "top": "Financial Services"
+ },
+ {
+  "ask": "What is HCLTech's net debt?",
+  "refuse": true
+ },
+ {
+  "ask": "What was TCS net profit in Q1 FY27?",
+  "refuse": true
+ },
+ {
+  "ask": "Should I buy HCLTech shares?",
+  "refuse": true
+ },
+ {
+  "ask": "What is revenue guidance for FY28?",
+  "refuse": true
+ }
+]
