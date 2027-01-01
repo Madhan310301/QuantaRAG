@@ -3,10 +3,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ask } from '../src/engine/answer';
 import { judge, type Check } from '../src/engine/score';
-import { loadHcltech } from './load';
+import { loadSamples } from './load';
 
-const checks = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'questions-hcltech.json'), 'utf8')) as Check[];
-const docs = await loadHcltech();
+const checks = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'questions-sample.json'), 'utf8')) as Check[];
+const docs = await loadSamples();
 const tally = { right: 0, refused: 0, wrong: 0 };
 for (const check of checks) {
   const answers = ask(check.ask, { docs });

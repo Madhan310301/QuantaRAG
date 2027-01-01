@@ -89,7 +89,7 @@ function sameNumber(f: Fact, n: Found): boolean {
   const size = Math.abs(inFull(f.value, f.unit));
   const said = inFull(n.value, n.unit);
   if (Math.abs(size - said) <= inFull(n.slack, n.unit)) return true;
-  // A bare "34,579" is compared with the digits on the page.
+  // A bare "5,231" is compared with the digits on the page.
   return !n.unit.scale && Math.abs(Math.abs(f.value) - n.value) <= n.slack * 0.01;
 }
 

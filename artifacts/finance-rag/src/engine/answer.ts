@@ -357,7 +357,7 @@ function smallPrint(fact: Fact, doc: Doc): string[] {
 function crossCheck(fact: Fact, row: Row, rows: Row[], period: Period): string[] {
   if (fact.value === null) return [];
   const own = terms(fact.label).join(' ');
-  // "HCLTech Services revenue" above a row called "Revenue" makes it a different, narrower figure.
+  // "Acme Services revenue" above a row called "Revenue" makes it a different, narrower figure.
   const names = companyTerms([row.doc.company, ...rows.map((r) => r.doc.company)]);
   const near = (r: Row) => withoutName(termsOf(r.facts[0]).near, names).filter((w) => !isPlain(w) && !FIGURES.has(w));
   const here = near(row);
@@ -601,7 +601,7 @@ const KINDS: [RegExp, RegExp][] = [
   [/\b(verticals?|industr\w+|sectors?)\b/i, /vertical|industr|sector(?![\s-]*\d)/i],
 ];
 
-/** "HCLTech" or "HCLTech Services" is the sum of the rows above it, not one of them. */
+/** "Acme" or "Acme Services" is the sum of the rows above it, not one of them. */
 function isWhole(label: string, company: string): boolean {
   const own = companyTerms([company]);
   const words = label.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(Boolean);

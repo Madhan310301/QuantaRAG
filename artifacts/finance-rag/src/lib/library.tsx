@@ -3,16 +3,17 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { buildDoc } from '@/engine/document';
 import { looksScanned, readPages } from '@/engine/pdf';
 import type { Doc } from '@/engine/types';
-import sampleQ1FY26 from '@assets/hcltech-q1-fy26-investor-release_1786371598409.pdf?url';
-import sampleQ4FY26 from '@assets/hcltech-q4-fy26-investor-release_1786371598410.pdf?url';
-import sampleQ1FY27 from '@assets/Financial-Results-for-the-quarter-ended-June-30-2026_1786371598410.pdf?url';
+import sampleQ1FY26 from '../../samples/tarnavel-q1-fy26-investor-release.pdf?url';
+import sampleQ4FY26 from '../../samples/tarnavel-q4-fy26-investor-release.pdf?url';
+import sampleQ1FY27 from '../../samples/tarnavel-q1-fy27-results-filing.pdf?url';
 import { explainPdfError, openPdf } from './pdfjs';
 import { fingerprint, isCurrent, loadAll, remove, save } from './store';
 
+/** Tarnavel Systems does not exist. samples/make_samples.py makes its PDFs. */
 const SAMPLES = [
-  { name: 'HCLTech Q1 FY27 results filing.pdf', url: sampleQ1FY27 },
-  { name: 'HCLTech Q4 FY26 investor release.pdf', url: sampleQ4FY26 },
-  { name: 'HCLTech Q1 FY26 investor release.pdf', url: sampleQ1FY26 },
+  { name: 'Tarnavel Q1 FY27 results filing (sample).pdf', url: sampleQ1FY27 },
+  { name: 'Tarnavel Q4 FY26 investor release (sample).pdf', url: sampleQ4FY26 },
+  { name: 'Tarnavel Q1 FY26 investor release (sample).pdf', url: sampleQ1FY26 },
 ];
 
 const LARGEST = 60 * 1024 * 1024;

@@ -6,7 +6,7 @@ import { buildDoc } from '../src/engine/document';
 import { looksScanned, readPages } from '../src/engine/pdf';
 import type { Doc } from '../src/engine/types';
 
-const assets = path.resolve(import.meta.dirname, '../../../attached_assets');
+const assets = path.resolve(import.meta.dirname, '../samples');
 
 export async function load(file: string): Promise<Doc> {
   const pdf = (await getDocument({ data: new Uint8Array(fs.readFileSync(file)), verbosity: 0 }).promise) as unknown as PDFDocumentProxy;
@@ -14,5 +14,5 @@ export async function load(file: string): Promise<Doc> {
   return buildDoc(name, name, await readPages(pdf), await looksScanned(pdf));
 }
 
-/** HCLTech's three public results PDFs, which are part of this repository. */
-export const loadHcltech = () => Promise.all(fs.readdirSync(assets).filter((f) => f.endsWith('.pdf')).map((f) => load(path.join(assets, f))));
+/** The three PDFs of Tarnavel Systems, a made-up company. */
+export const loadSamples = () => Promise.all(fs.readdirSync(assets).filter((f) => f.endsWith('.pdf')).map((f) => load(path.join(assets, f))));

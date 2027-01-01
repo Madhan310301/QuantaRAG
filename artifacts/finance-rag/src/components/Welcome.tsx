@@ -14,22 +14,22 @@ export function Welcome() {
       <div className="row">
         <AddButton>Add a results PDF</AddButton>
         <button type="button" className="second" onClick={() => void addSamples()} disabled={busy}>
-          Try it with HCLTech’s results
+          Try it with a sample company
         </button>
       </div>
       <Jobs />
 
       <figure className="exhibit">
-        <blockquote>“Revenue for the June 2026 quarter grew 6.7% on the year.”</blockquote>
+        <blockquote>“Revenue for the June 2026 quarter grew 9.2% on the year.”</blockquote>
         <div className="exhibit-paper">
           <div className="exhibit-strip">
-          <img src={clipping} width={1860} height={390} alt="Part of HCLTech’s filing. Revenue from operations: 34,579 for the quarter ended 30 June 2026, and 30,349 for the quarter ended 30 June 2025." />
+          <img src={clipping} width={1860} height={468} alt="Part of a sample company’s filing. Revenue from operations: 5,231 for the quarter ended 30 June 2026, and 4,569 for the quarter ended 30 June 2025." />
           <span className="mark mark-figure exhibit-now" />
           <span className="mark mark-figure exhibit-then" />
           </div>
         </div>
         <figcaption>
-          <strong>It grew 13.9%.</strong> The sentence above sounds right. Page 2 of HCLTech’s filing shows it is not: 34,579 crore against 30,349 crore a year earlier.
+          <strong>It grew 14.5%.</strong> The sentence above sounds right. Page 2 of the filing shows it is not: 5,231 crore against 4,569 crore a year earlier. (Tarnavel Systems is made up, to show how this works.)
         </figcaption>
       </figure>
 

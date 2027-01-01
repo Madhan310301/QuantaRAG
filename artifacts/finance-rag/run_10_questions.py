@@ -22,7 +22,7 @@ def main():
         ("7. Dividends / Buybacks", "Were any dividends or share buybacks announced?"),
         ("8. Top Risks & Challenges", "What are the top risks or challenges highlighted in the releases?"),
         ("9. 3-Line Summary", "Provide a 3-line summary of overall performance across quarters."),
-        ("10. Trap Question (Refusal Test)", "What was C Vijayakumar's personal shareholding percentage in HCLTech in 2015?"),
+        ("10. Trap Question (Refusal Test)", "What was the CEO's personal shareholding percentage in the company in 2015?"),
     ]
 
     results = []

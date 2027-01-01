@@ -2,7 +2,7 @@
 
 **Ask about a company's results, and see the line each figure came from.**
 
-![QuantaRAG answering a question about HCLTech's results, marking the figure on the filing, and then checking a paragraph that has wrong numbers in it](docs/demo.gif)
+![QuantaRAG answering a question about a made-up sample company, marking the figure on the filing, and then checking a paragraph that has wrong numbers in it](docs/demo.gif)
 
 Company results come as long PDFs. Search finds the word but not the answer. AI tools answer in a confident sentence, and nothing on the screen tells you when the number is wrong.
 
@@ -22,20 +22,21 @@ It works without an account, a server or an API key, and your PDFs are never upl
 
 - **Figures are never generated.** They are copied from a table on a page you can see.
 - **It keeps track of what a number is.** Each one is stored with its row, period, currency, unit, and whether it covers the group or the parent company alone.
-- **It points out traps.** For HCLTech's FY26 net income, it gives ₹17,361 crore, quotes the small print about a one-time cost, and tells you that another filing says ₹16,652 crore.
+- **It points out traps.** For the sample company's FY26 net income, it gives ₹2,220 crore, and tells you that another document says ₹2,379 crore because that one leaves out a one-time cost.
 - **It would rather say no.** It won't offer casino revenue when you ask for revenue, or guess at a smudged digit in a scan.
 
 ## How well it works
 
 | Test | Right | Declined | Wrong or incomplete |
 |---|---|---|---|
-| HCLTech: 75 questions on the three PDFs in this repository | 75 | 0 | 0 |
+| The made-up sample company: 71 questions on the three PDFs in this repository | 71 | 0 | 0 |
+| A large listed company's real results: 75 questions on three PDFs | 75 | 0 | 0 |
 | New filings, first try: 34 questions on five PDFs | 28 | 5 | 1 |
 | Companies the app was not built on, first try with an earlier version: 27 questions on four PDFs | 23 | 0 | 4 |
 
-All the answers were written down by hand from the PDFs before the app was asked.
+The expected answers were written down from the documents, not taken from the app.
 
-- **The HCLTech score** shows that known questions keep working. The app was improved using them, so it does not predict how well new documents will do.
+- **The first two rows** show that known questions keep working. The app was improved using them, and the sample PDFs have a clean layout made for this project, so neither row predicts how well new documents will do. The real company is not named here and its PDFs are not included.
 - **New filings** are from Ulta Beauty, Costco, Intel, PepsiCo and Best Buy. The app had been improved on other filings from these companies. None of the 28 answers had a false figure. In the one marked incomplete, it found the right revenue but could not work out the growth.
 - **New companies** are MGM Resorts, McDonald's, PG&E and Pfizer. Two of the four wrong answers had the right number with the wrong unit. The other two gave one part of revenue instead of the total. The causes were then fixed.
 
@@ -86,14 +87,14 @@ The site is static, so it can be hosted free. `vercel.json` is already set up fo
 ## Limits
 
 - It is built for results releases and exchange filings with tables in English. Annual reports and unusual layouts are less tested.
-- HCLTech is the only Indian company tested so far. The others are American.
+- Real filings from only one Indian company have been tested so far. The others are American.
 - A PDF made only of page pictures has no text to read. Scans with a text layer work, and the app warns that digits can be misread.
 - It reads what the document prints. It does not judge whether a company is a good investment.
 
 ## The original Python version
 
-This project began as a course assignment: a RAG app with PyPDF, ChromaDB, OpenAI embeddings and GPT-4o. That version is unchanged in [`artifacts/finance-rag`](artifacts/finance-rag) (`app.py`, `ingest.py`, `rag.py`, `api/main.py`). Its saved test run answered 3 of 9 answerable questions and declined the other 6, although most of those answers are in the PDFs. That result is why this version was built. The report and slides in this repository describe the original.
+This project began as a course assignment: a RAG app with PyPDF, ChromaDB, OpenAI embeddings and GPT-4o. That version is kept in [`artifacts/finance-rag`](artifacts/finance-rag) (`app.py`, `ingest.py`, `rag.py`, `api/main.py`). Its saved test run answered 3 of 9 answerable questions and declined the other 6, although most of those answers are in the PDFs. That result is why this version was built.
 
 ## Credits
 
-Built by [Madhan Kumar T](https://madhankumart.in). HCLTech's PDFs are public filings and belong to HCLTech, which is not connected with this project. Set in [Anek Latin](https://fonts.google.com/specimen/Anek+Latin) by Ek Type.
+Built by [Madhan Kumar T](https://madhankumart.in). Tarnavel Systems, the sample company, does not exist: [`make_samples.py`](artifacts/finance-rag/samples/make_samples.py) makes its PDFs, and every figure in them is invented. This project is not connected with or approved by any company. Set in [Anek Latin](https://fonts.google.com/specimen/Anek+Latin) by Ek Type.

@@ -4,6 +4,7 @@
  * The order matters: longer and more exact phrases come first.
  */
 const SAME: [RegExp, string | ((found: string) => string)][] = [
+  [/\b(last|trailing|previous) (twelve|12) months\b|\bttm\b/g, 'ltm'],
   [/\b((head ?count|employees?|staff|people|workforce) )?(attrition|employee turnover|staff turnover)( rate)?\b/g, ' attrition '],
   [/\brevenues? (share|mix|contribution|split)\b|\b(share|mix|contribution) (of|to) (the )?(total )?revenues?\b/g, ' revenue mix '],
   [/\b(current|full|whole|entire) (quarter|year|period)\b|\bu\.?s\.? gaap\b/g, ' '],
@@ -129,13 +130,13 @@ export const companyKey = (name: string) =>
     .replace(SUFFIX, ' ')
     .replace(/[^a-z0-9]/g, '');
 
-/** "HCLTech" and "HCL Technologies Limited" are one company. */
+/** "AcmeTech" and "Acme Technologies Limited" are one company. */
 export function sameCompany(a: string, b: string): boolean {
   const [x, y] = [companyKey(a), companyKey(b)].sort((p, q) => p.length - q.length);
   return x.length >= 4 ? y.startsWith(x) : x === y;
 }
 
-/** Drops a company's own name, also from the front of its products: "HCLSoftware" becomes "software". */
+/** Drops a company's own name, also from the front of its products: "AcmeSoftware" becomes "software". */
 export function withoutName(list: string[], own: Set<string>): string[] {
   const names = [...own].filter((n) => n.length >= 3).sort((a, b) => b.length - a.length);
   const out = list.flatMap((term) => {

@@ -71,7 +71,7 @@ const SIZE: Record<string, number> = {
   billion: 1e9,
 };
 
-/** The full amount, so that ₹1,301 billion and ₹130,144 crore can be compared. */
+/** The full amount, so that ₹194 billion and ₹19,430 crore can be compared. */
 export function inFull(value: number, unit: Unit): number {
   return value * (SIZE[unit.scale] ?? 1);
 }

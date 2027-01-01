@@ -1,6 +1,6 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=QuantaRAG%20Workspace&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Retrieval-Augmented%20Generation%20for%20Quarterly%20Financial%20Filings&descAlignY=58&descSize=18" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2ECC71&center=true&vCenter=true&width=780&lines=Zero-Hallucination+Financial+Q%26A;Quarter-Aware+Chunk+Retrieval;Page-Level+Source+Citations;Built+for+HCLTech+Financial+Analysis" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=2ECC71&center=true&vCenter=true&width=780&lines=Zero-Hallucination+Financial+Q%26A;Quarter-Aware+Chunk+Retrieval;Page-Level+Source+Citations;Built+for+Quarterly+Results" alt="Typing SVG" />
   <br/>
 </div>
 
@@ -12,11 +12,9 @@
 - [🏗️ System Architecture](#%EF%B8%8F-system-architecture)
 - [🛠️ Tech Stack](#%EF%B8%8F-tech-stack)
 - [⚙️ How It Works](#%EF%B8%8F-how-it-works)
-- [🖼️ Visual Walkthrough](#%EF%B8%8F-visual-walkthrough)
 - [🧪 Verification & Test Results](#-verification--test-results)
 - [📁 Project Structure](#-project-structure)
 - [🚀 Getting Started & How to Use](#-getting-started--how-to-use)
-- [📊 Deliverables (PPT & Report)](#-deliverables-ppt--report)
 - [🏁 Conclusion](#-conclusion)
 
 ---
@@ -24,7 +22,7 @@
 ## 🎯 Overview
 **QuantaRAG Workspace** is an enterprise-grade Retrieval-Augmented Generation (RAG) platform purpose-built for financial analysts, auditors, and investors who need trustworthy answers from quarterly results, earnings releases, and financial statements — with zero cross-quarter hallucination and full page-level auditability.
 
-Built specifically to process **HCLTech** quarterly financial results (Q1 FY27, Q4 FY26, Q3 FY26).
+Built specifically to process a large IT company's quarterly financial results (Q1 FY27, Q4 FY26, Q3 FY26).
 
 ---
 
@@ -96,8 +94,8 @@ flowchart TD
   Every chunk is tagged with its own source label before it is embedded, so retrieval can never lose track of which quarter a number belongs to:
   
   ```text
-  [Document: hcltech_q1_fy27.pdf | Period: Q1 FY27 | Page: 4]
-  Revenue for Q1 FY27 stood at Rs 28,057 Cr...
+  [Document: q1_fy27.pdf | Period: Q1 FY27 | Page: 4]
+  Revenue for Q1 FY27 stood at ...
   ```
   
   Metadata (`source_file`, `page_number`, `quarter`, `total_chunks`) is stored alongside each vector in ChromaDB.
@@ -126,23 +124,6 @@ flowchart TD
 
 ---
 
-## 🖼️ Visual Walkthrough
-
-The workspace ships with 8 core visual UI screenshot modules:
-
-| # | Module / State | Interface Screenshot |
-| :---: | :--- | :--- |
-| **1** | **QuantaRAG Workspace Home (Initial State)** | ![Workspace Home](../../ppt_screenshots/screen_1_workspace_empty.png) |
-| **2** | **PDF Document Queue & Staging** | ![Staged Queue](../../ppt_screenshots/screen_2_staged_queue.png) |
-| **3** | **ChromaDB Vector Indexing Complete** | ![Indexing Complete](../../ppt_screenshots/screen_3_indexing_complete.png) |
-| **4** | **Document Metadata Inspector Modal** | ![Metadata Inspector](../../ppt_screenshots/screen_4_metadata_inspector.png) |
-| **5** | **Grounded Q&A Response & Page Citations** | ![Grounded Answer](../../ppt_screenshots/screen_5_grounded_qa_answer.png) |
-| **6** | **Preset Financial Sample Questions** | ![Sample Questions](../../ppt_screenshots/screen_6_sample_questions.png) |
-| **7** | **Corpus Document Library View (`/documents`)** | ![Documents Library](../../ppt_screenshots/screen_7_documents_library.png) |
-| **8** | **Saved Research Stream Log (`/saved`)** | ![Saved Research](../../ppt_screenshots/screen_8_saved_research.png) |
-
----
-
 ## 🧪 Verification & Test Results
 
 <table>
@@ -156,7 +137,7 @@ The workspace ships with 8 core visual UI screenshot modules:
       <i>Query:</i> "What was the total revenue reported in Q1 FY27?"
     </td>
     <td valign="top">
-      ✅ Correctly retrieved <b>Rs. 28,057 Cr (US$ 3,364 M)</b> with page citation <code>hcltech_q1_fy27.pdf (Page 4)</code> — zero cross-quarter confusion.
+      ✅ Retrieved a revenue figure with page citation <code>q1_fy27.pdf (Page 4)</code> — zero cross-quarter confusion.
     </td>
   </tr>
   <tr>
@@ -197,9 +178,6 @@ QuantaRAG/
 │       ├── index.html           # QuantaRAG HTML template & meta header tags
 │       ├── vite.config.ts       # Vite bundler configuration
 │       └── requirements.txt     # Python dependencies
-├── ppt_screenshots/             # Generated visual panel screenshots (Panels 1–8)
-├── QuantaRAG_Workspace_Presentation.pptx # 10-slide PowerPoint presentation
-├── QuantaRAG_Workspace_Project_Report.md  # Formal project report document
 └── README.md                    # Project documentation
 ```
 
@@ -263,13 +241,6 @@ Open your browser and navigate to: **`http://127.0.0.1:5173/`**
 4. **Manage Corpus & View Research History:**
    - Navigate to **Documents (`/documents`)** to filter files by quarter, view sizes, or inspect chunk counts.
    - Navigate to **Saved Research (`/saved`)** to view all historical questions, session document sources, and export query logs.
-
----
-
-## 📊 Deliverables (PPT & Report)
-
-- **PowerPoint Presentation:** [`QuantaRAG_Workspace_Presentation.pptx`](./QuantaRAG_Workspace_Presentation.pptx) (10 slides featuring Slide 7 with 8 visual screenshots).
-- **Formal Project Report:** [`QuantaRAG_Workspace_Project_Report.md`](./QuantaRAG_Workspace_Project_Report.md) (Complete technical analysis document).
 
 ---
 

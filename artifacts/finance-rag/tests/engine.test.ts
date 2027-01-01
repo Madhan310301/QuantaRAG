@@ -11,20 +11,20 @@ import { judge, type Check } from '../src/engine/score';
 import { spread } from '../src/engine/tables';
 import type { Doc } from '../src/engine/types';
 import { sameCompany, terms } from '../src/engine/words';
-import { loadHcltech } from './load';
+import { loadSamples } from './load';
 
 let docs: Doc[];
 before(async () => {
-  docs = await loadHcltech();
+  docs = await loadSamples();
 });
 
 test('numbers are read as printed, and unclear ones are refused', () => {
-  assert.equal(parseNumber('34,579')?.value, 34579);
-  assert.equal(parseNumber('1,30,144')?.value, 130144, 'Indian commas');
-  assert.equal(parseNumber('(1,570)')?.value, -1570);
+  assert.equal(parseNumber('45,231')?.value, 45231);
+  assert.equal(parseNumber('1,19,430')?.value, 119430, 'Indian commas');
+  assert.equal(parseNumber('(1,260)')?.value, -1260);
   assert.equal(parseNumber('$(0.16)')?.value, -0.16);
   assert.equal(parseNumber('16.5%*')?.value, 16.5);
-  for (const bad of ['7,(125', '(1,570', '3,49', 'Q1', '-', '12 34']) assert.equal(parseNumber(bad), null, bad);
+  for (const bad of ['7,(125', '(1,260', '3,49', 'Q1', '-', '12 34']) assert.equal(parseNumber(bad), null, bad);
   assert.equal(formatValue(-2.5, { currency: '', scale: '%' }), '−2.5%');
 });
 
@@ -47,44 +47,50 @@ test('different words for one figure meet, and different figures stay apart', ()
   assert.deepEqual(terms('Net income'), terms('Profit for the period/ year (refer note 5)'));
   assert.notDeepEqual(terms('profit before tax'), terms('net profit'));
   assert.notDeepEqual(terms('Sales and Support'), terms('sales'));
-  assert.equal(sameCompany('HCLTech', 'HCL Technologies Limited'), true);
+  assert.equal(sameCompany('AcmeTech', 'Acme Technologies Limited'), true);
   assert.equal(sameCompany('Tata Steel', 'Tata Motors'), false);
 });
 
 test('every question of the answer key is answered correctly', () => {
-  const checks = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'questions-hcltech.json'), 'utf8')) as Check[];
+  const checks = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'questions-sample.json'), 'utf8')) as Check[];
   for (const check of checks) assert.equal(judge(check, ask(check.ask, { docs })), 'right', check.ask);
 });
 
 test('group and parent-company results are never mixed up', () => {
-  assert.equal(ask('revenue Q1 FY27', { docs })[0].points[0].fact.value, 34579);
-  assert.equal(ask('standalone revenue Q1 FY27', { docs })[0].points[0].fact.value, 14337);
-  const smudged = ask('standalone net profit Q1 FY27', { docs })[0];
-  assert.equal(smudged.kind, 'none', 'the scan is unclear here');
-  assert.equal(smudged.evidence[0].page, 4, 'but the place is shown');
+  assert.equal(ask('revenue Q1 FY27', { docs })[0].points[0].fact.value, 5231);
+  assert.equal(ask('standalone revenue Q1 FY27', { docs })[0].points[0].fact.value, 2249);
 });
 
-test('two filings that disagree are both mentioned', () => {
+test('two documents that disagree are both mentioned', () => {
   const notes = ask('net income FY26', { docs })[0].notes.join(' ');
-  assert.match(notes, /16,652/);
+  assert.match(notes, /2,379/);
+});
+
+test('small print that changes a figure is quoted', () => {
+  const notes = ask('net profit Q3 FY26', { docs })[0].notes.join(' ');
+  assert.match(notes, /one-time cost.*516 crore/);
 });
 
 test('a question for two figures gets two answers', () => {
   const answers = ask('revenue and net profit in FY26', { docs });
-  assert.deepEqual(answers.map((a) => a.points[0].fact.value), [130144, 17361]);
+  assert.deepEqual(answers.map((a) => a.points[0].fact.value), [19430, 2220]);
+});
+
+test('a twelve-month rate is found by its plain name', () => {
+  assert.equal(ask('attrition rate Q4 FY26', { docs })[0].points[0].fact.value, 11.4);
 });
 
 test('the checker finds a wrong growth rate, a wrong period and an invented number', () => {
-  const text = 'Revenue for Q1 FY27 was ₹34,579 crore (US$ 3,364 million), a growth of 6.7% year on year. It will spend ₹9,876 crore on chips.';
+  const text = 'Revenue for Q1 FY27 was ₹5,231 crore (US$ 534 million), a growth of 9.2% year on year. It will spend ₹9,876 crore on chips.';
   assert.deepEqual(checkText(text, { docs }).map((c) => c.status), ['match', 'differs', 'differs', 'missing']);
-  assert.equal(checkText('Revenue in FY26 was $14.7 billion.', { docs })[0].status, 'match', 'rounded figures match');
+  assert.equal(checkText('Revenue in FY26 was $2.2 billion.', { docs })[0].status, 'match', 'rounded figures match');
   assert.equal(checkText('That is a growth of 25%.', { docs }, 'revenue growth in Q1 FY27')[0].status, 'differs');
-  assert.deepEqual(checkText('The board met on 13 July 2026 for 4 hours.', { docs }), []);
+  assert.deepEqual(checkText('The board met on 16 July 2026 for 4 hours.', { docs }), []);
 });
 
-test('quarters are not mixed with twelve-month figures when compared', () => {
+test('each quarter is compared with the same figure in other quarters', () => {
   const eps = compare(docs, 'Q').rows.find((r) => r.name.startsWith('Earnings'))!;
-  assert.deepEqual(eps.cells.flatMap((c) => (c ? [c.fact.value] : [])), [17.06, 16.56, 14.17]);
+  assert.deepEqual(eps.cells.slice(0, 3).map((c) => c?.fact.value), [15.31, 14.38, 16.15]);
 });
 
 test('with no documents, the reader is told what to do', () => {

@@ -63,7 +63,7 @@ export function DocumentsView() {
         <AddButton>Add PDFs</AddButton>
         {docs.length === 0 && (
           <button type="button" className="quiet" onClick={() => void addSamples()}>
-            Use HCLTech’s results
+            Use the sample company
           </button>
         )}
       </div>

@@ -11,7 +11,7 @@ const WORDS: Record<Status, { short: string; many: string; sign: string }> = {
 };
 
 export const EXAMPLE =
-  'HCLTech’s revenue for Q1 FY27 was ₹34,579 crore (US$ 3,364 million), a growth of 6.7% year on year. Net profit in Q1 FY27 was ₹4,626 crore. Free cash flow in FY26 was ₹21,153 crore, and attrition in Q4 FY26 was 12.5%.';
+  'Tarnavel’s revenue for Q1 FY27 was ₹5,231 crore (US$ 534 million), a growth of 9.2% year on year. Net profit in Q1 FY27 was ₹640 crore. Free cash flow in FY26 was ₹2,472 crore, and attrition in Q4 FY26 was 11.4%.';
 
 /** Text with each number marked by whether the documents agree with it. */
 export function MarkedText({ text, claims, onFocus, onPick }: { text: string; claims: Claim[]; onFocus: (e: Evidence) => void; onPick?: (c: Claim) => void }) {
@@ -72,7 +72,7 @@ export function CheckView({ docs, onFocus, onOpen }: { docs: Doc[]; onFocus: (e:
   const counts = (['match', 'differs', 'elsewhere', 'missing'] as Status[])
     .map((s) => ({ s, n: claims.filter((c) => c.status === s).length }))
     .filter((c) => c.n);
-  const isHcl = docs.some((d) => /^hcl/i.test(d.company));
+  const hasSample = docs.some((d) => /^tarnavel/i.test(d.company));
 
   return (
     <div className="check">
@@ -90,7 +90,7 @@ export function CheckView({ docs, onFocus, onOpen }: { docs: Doc[]; onFocus: (e:
           <button type="submit" className="main" disabled={!draft.trim()}>
             Check numbers
           </button>
-          {isHcl && (
+          {hasSample && (
             <button type="button" className="quiet" onClick={() => run(EXAMPLE)}>
               Try an example with mistakes in it
             </button>
@@ -103,7 +103,7 @@ export function CheckView({ docs, onFocus, onOpen }: { docs: Doc[]; onFocus: (e:
           {claims.length === 0 ? (
             <div className="none">
               <p className="none-title">There are no figures in this text.</p>
-              <p>Add a sentence with an amount or a percentage, such as “Revenue was ₹34,579 crore in Q1 FY27”.</p>
+              <p>Add a sentence with an amount or a percentage, such as “Revenue was ₹5,231 crore in Q1 FY27”.</p>
             </div>
           ) : (
             <>
